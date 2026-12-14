@@ -1,0 +1,1537 @@
+{
+ "al-high-falls-park": [
+  34.43814,
+  -86.05248,
+  "hamlet",
+  "Grove Oak, DeKalb County, Alabama, 35975, United States",
+  "Grove Oak, Alabama"
+ ],
+ "al-moss-rock-preserve": [
+  33.38576,
+  -86.84015,
+  "nature_reserve",
+  "Moss Rock Preserve, Country Club Highlands, Hoover, Jefferson County, Alabama, United States"
+ ],
+ "al-lookout-mountain-parkway": [
+  34.50335,
+  -85.61766,
+  "tertiary",
+  "Lookout Mountain Parkway, Fort Payne, DeKalb County, Alabama, 35984, United States"
+ ],
+ "al-cheaha-bald-rock-overlook": [
+  33.13666,
+  -85.65479,
+  "residential",
+  "Bald Rock Road, Clay County, Alabama, 36266, United States",
+  "Bald Rock, Clay County, Alabama"
+ ],
+ "al-dauphin-island-beaches": [
+  30.2542,
+  -88.11248,
+  "administrative",
+  "Dauphin Island, Mobile County, Alabama, 36528, United States",
+  "Dauphin Island, Mobile County, Alabama"
+ ],
+ "al-weeks-bay-reserve": [
+  30.41852,
+  -87.83126,
+  "nature_reserve",
+  "Weeks Bay National Estuarine Research Reserve, 11300, Turkey Branch, Fairhope, Baldwin County, Alabama, 36532,"
+ ],
+ "ak-horsetail-falls": [
+  61.06772,
+  -145.90723,
+  "waterfall",
+  "Horsetail Falls, Valdez, Unorganized Borough, Alaska, United States"
+ ],
+ "ak-seward-highway": [
+  61.00528,
+  -149.69417,
+  "cape",
+  "Beluga Point, Anchorage, Alaska, United States",
+  "Beluga Point, Alaska"
+ ],
+ "ak-dalton-highway": [
+  65.52444,
+  -148.54472,
+  "hamlet",
+  "Livengood, Unorganized Borough, Alaska, United States",
+  "Livengood, Alaska"
+ ],
+ "ak-alaska-railroad": [
+  61.22167,
+  -149.89047,
+  "train_station",
+  "Anchorage Rail Depot, 411, West 1st Avenue, Anchorage, Alaska, 99501, United States",
+  "411 West 1st Avenue, Anchorage, Alaska"
+ ],
+ "ak-alaska-wildlife-conservation-center": [
+  60.82477,
+  -148.9837,
+  "zoo",
+  "Alaska Wildlife Conservation Center, Portage Curve Pathway, Anchorage, Alaska, United States"
+ ],
+ "az-musical-instrument-museum": [
+  33.66751,
+  -111.97834,
+  "museum",
+  "Musical Instrument Museum, 4725, East Mayo Boulevard, Desert View, Phoenix, Maricopa County, Arizona, 85050, U"
+ ],
+ "ar-cedar-falls-at-petit-jean": [
+  35.12158,
+  -92.93416,
+  "waterfall",
+  "Cedar Falls, Conway County, Arkansas, United States"
+ ],
+ "ar-haw-creek-falls": [
+  35.67783,
+  -93.2552,
+  "waterfall",
+  "Haw Creek Falls, Johnson County, Arkansas, United States"
+ ],
+ "ar-triple-falls-at-camp-orr": [
+  36.05464,
+  -93.25806,
+  "waterfall",
+  "Triple Falls, Newton County, Arkansas, United States"
+ ],
+ "ar-arkansas-grand-canyon-overlook": [
+  35.94534,
+  -93.16232,
+  "hotel",
+  "Cliff House Inn, AR 7, Crossroad, Newton County, Arkansas, 72641, United States",
+  "Cliff House Inn, Jasper, Arkansas"
+ ],
+ "ar-scenic-highway-7": [
+  35.72091,
+  -93.09601,
+  "hamlet",
+  "Sand Gap, Pope County, Arkansas, United States",
+  "Sand Gap, Arkansas"
+ ],
+ "co-million-dollar-highway": [
+  38.01692,
+  -107.66975,
+  "trunk",
+  "Million Dollar Highway, Ouray, Ouray County, Colorado, 81427, United States"
+ ],
+ "co-meow-wolf-denver": [
+  39.74083,
+  -105.0158,
+  "gallery",
+  "Convergence Station - Meow Wolf, 1338, 1st Street, Denver, Colorado, 80204, United States"
+ ],
+ "co-glenwood-hot-springs-pool": [
+  39.54952,
+  -107.32285,
+  "retail",
+  "Glenwood Hot Springs, 401, North River Street, Village Plaza Shopping Center, Glenwood Springs, Garfield Count",
+  "Glenwood Hot Springs, Colorado"
+ ],
+ "ct-chapman-falls": [
+  41.48386,
+  -72.34184,
+  "waterfall",
+  "Chapman Falls, East Haddam, Lower Connecticut River Valley Planning Region, Connecticut, 06423, United States"
+ ],
+ "ct-great-falls": [
+  41.96257,
+  -73.37207,
+  "waterfall",
+  "Great Falls, Falls Village, Canaan, Northwest Hills Planning Region, Connecticut, 06031, United States"
+ ],
+ "ct-litchfield-hills": [
+  41.74732,
+  -73.18872,
+  "administrative",
+  "Litchfield, Northwest Hills Planning Region, Connecticut, United States",
+  "Litchfield, Connecticut"
+ ],
+ "ct-connecticut-route-169": [
+  41.94843,
+  -71.97415,
+  "administrative",
+  "Woodstock, Northeastern Connecticut Planning Region, Connecticut, United States",
+  "Woodstock, Connecticut"
+ ],
+ "ct-pez-visitor-center": [
+  41.26377,
+  -72.99709,
+  "attraction",
+  "PEZ Visitor Center, 35, Prindle Hill Road, Orange, South Central Connecticut Planning Region, Connecticut, 064"
+ ],
+ "de-delaware-bayshore-byway": [
+  39.24093,
+  -75.5168,
+  "administrative",
+  "Leipsic, Kent County, Delaware, United States",
+  "Leipsic, Delaware"
+ ],
+ "de-zwaanendael-museum": [
+  38.77405,
+  -75.13918,
+  "museum",
+  "Zwaanendael Museum, 102, Kings Highway, Lewes, Sussex County, Delaware, 19958, United States"
+ ],
+ "de-rehoboth-beach-boardwalk": [
+  38.71434,
+  -75.07627,
+  "theme_park",
+  "Funland, 6, South Boardwalk, Rehoboth Beach, Sussex County, Delaware, 19971, United States",
+  "Funland, Rehoboth Beach"
+ ],
+ "fl-overseas-highway": [
+  24.75174,
+  -80.96946,
+  "trunk",
+  "Overseas Highway, Valhalla, Marathon, Monroe County, Florida, 33052, United States"
+ ],
+ "fl-sanibel-lighthouse-beach-park": [
+  26.45295,
+  -82.01423,
+  "lighthouse",
+  "Sanibel Lighthouse, 110, Periwinkle Way, Sanibel, Lee County, Florida, 33957, United States",
+  "Sanibel Lighthouse, Florida"
+ ],
+ "fl-walt-disney-world": [
+  28.41908,
+  -81.58172,
+  "theme_park",
+  "Magic Kingdom, 1180, Seven Seas Drive, Bay Lake, Orange County, Florida, 32830, United States",
+  "Magic Kingdom, Florida"
+ ],
+ "ga-minnehaha-falls": [
+  34.74718,
+  -83.48023,
+  "waterfall",
+  "Minnehaha Falls, Rabun County, Georgia, 30552, United States"
+ ],
+ "ga-richard-b-russell-scenic-highway": [
+  34.72503,
+  -83.83772,
+  "secondary",
+  "Richard B. Russell Scenic Highway, White County, Georgia, 30528, United States"
+ ],
+ "ga-driftwood-beach": [
+  31.11088,
+  -81.40594,
+  "beach",
+  "Driftwood Beach, St. Simons, Glynn County, Georgia, United States"
+ ],
+ "hi-koke-e-state-park": [
+  22.13036,
+  -159.6576,
+  "museum",
+  "Kokee Natural History Museum, Kōkeʻe Road, Kauaʻi County, Hawaii, 96796, United States",
+  "Kokee Natural History Museum, Hawaii"
+ ],
+ "hi-twin-falls": [
+  20.91095,
+  -156.24291,
+  "waterfall",
+  "Twin Falls, Maui County, Hawaii, 96708, United States"
+ ],
+ "hi-mauna-kea-visitor-information-station": [
+  19.75913,
+  -155.45597,
+  "office",
+  "Mauna Kea Visitor Information Station, Mauna Kea Access Road, Hawaiʻi County, Hawaii, 96749, United States"
+ ],
+ "hi-puu-ualakaa-state-wayside": [
+  21.31351,
+  -157.82278,
+  "peak",
+  "Round Top, Honolulu, Honolulu County, Hawaii, 96822, United States",
+  "Puʻu ʻUalakaʻa, Honolulu"
+ ],
+ "hi-hawaii-tropical-bioreserve-and-garden": [
+  19.80838,
+  -155.0937,
+  "garden",
+  "Hawaiʻi Tropical Botanical Garden, 27-717, Hawaiʻi County, Hawaii, United States",
+  "Hawaii Tropical Botanical Garden"
+ ],
+ "hi-dole-plantation": [
+  21.52591,
+  -158.0378,
+  "attraction",
+  "The Dole Plantation, 64-1550, Kamehameha Highway, Honolulu County, Hawaii, 96786, United States"
+ ],
+ "id-perrine-coulee-falls": [
+  42.59692,
+  -114.47223,
+  "waterfall",
+  "Perrine Coulee Falls, Twin Falls County, Idaho, 83303, United States"
+ ],
+ "id-fall-creek-falls": [
+  43.44108,
+  -111.37715,
+  "waterfall",
+  "Fall Creek Falls, Bonneville County, Idaho, 83449, United States"
+ ],
+ "id-sawtooth-scenic-byway": [
+  43.87038,
+  -114.71281,
+  "yes",
+  "Galena Summit, Blaine County, Idaho, United States",
+  "Galena Summit, Idaho"
+ ],
+ "id-museum-of-idaho": [
+  43.49063,
+  -112.03792,
+  "museum",
+  "The Museum of Idaho, North Eastern Avenue, Downtown, Idaho Falls, Bonneville County, Idaho, 83403, United Stat"
+ ],
+ "id-roaring-springs-waterpark": [
+  43.59218,
+  -116.39799,
+  "water_park",
+  "Roaring Springs Waterpark, 400, West Overland Road, Meridian, Ada County, Idaho, 83642, United States"
+ ],
+ "il-garden-of-the-gods-recreation-area": [
+  37.60357,
+  -88.38157,
+  "nature_reserve",
+  "Garden of the Gods Recreation Area, Saline County, Illinois, 62947, United States"
+ ],
+ "il-great-river-road": [
+  38.89375,
+  -90.19583,
+  "primary",
+  "Great River Road, Alton, Madison County, Illinois, 62002, United States"
+ ],
+ "il-route-66-hall-of-fame-museum": [
+  40.88095,
+  -88.62904,
+  "museum",
+  "Route 66 Association Hall of Fame & Museum, 110, West Howard Street, Pontiac, Pontiac Township, Livingston Cou",
+  "110 West Howard Street, Pontiac, Illinois"
+ ],
+ "in-cataract-falls": [
+  39.43342,
+  -86.81325,
+  "service",
+  "Cataract Falls Covered Bridge, Cataract, Owen County, Indiana, United States"
+ ],
+ "in-ohio-river-scenic-byway": [
+  38.73589,
+  -85.37996,
+  "administrative",
+  "Madison, Jefferson County, Indiana, 47052, United States",
+  "Madison, Jefferson County, Indiana"
+ ],
+ "in-studebaker-national-museum": [
+  41.67464,
+  -86.26189,
+  "museum",
+  "The Studebaker National Museum, 201, Chapin Street, Near West Side, South Bend, Saint Joseph County, Indiana, "
+ ],
+ "ia-dunning-s-spring-park": [
+  43.31145,
+  -91.78787,
+  "park",
+  "Dunnings Spring Park, Decorah, Decorah Township, Winneshiek County, Iowa, United States",
+  "Dunnings Spring Park, Decorah"
+ ],
+ "ia-malanaphy-springs": [
+  43.35546,
+  -91.83477,
+  "spring",
+  "Malanaphy Springs, Wagon Road, Canoe Township, Winneshiek County, Iowa, 52101, United States"
+ ],
+ "ia-bridal-veil-falls-at-pikes-peak": [
+  42.9992,
+  -91.16679,
+  "waterfall",
+  "Bridal Veil Falls, Mendon Township, Clayton County, Iowa, 52158, United States"
+ ],
+ "ia-siewers-spring": [
+  43.27372,
+  -91.7784,
+  "park",
+  "Siewers Spring State Park, 2321, Decorah, Decorah Township, Winneshiek County, Iowa, 52101, United States"
+ ],
+ "ia-loess-hills-national-scenic-byway": [
+  41.92253,
+  -95.85144,
+  "administrative",
+  "Moorhead, Spring Valley Township, Monona County, Iowa, United States",
+  "Moorhead, Iowa"
+ ],
+ "ia-great-river-road": [
+  42.80091,
+  -91.10806,
+  "secondary",
+  "Great River Road, Guttenberg, Jefferson Township, Clayton County, Iowa, 52052, United States"
+ ],
+ "ia-iowa-80-trucking-museum": [
+  41.62108,
+  -90.78118,
+  "museum",
+  "lowa 80 Trucking Museum, 505, Sterling Drive, Walcott, Hickory Grove Township, Scott County, Iowa, 52773, Unit",
+  "505 Sterling Drive, Walcott, Iowa"
+ ],
+ "ks-geary-state-fishing-lake-waterfall": [
+  38.90015,
+  -96.86042,
+  "reservoir",
+  "Geary State Fishing Lake, Geary County, Kansas, United States"
+ ],
+ "ks-chase-lake-falls": [
+  38.36669,
+  -96.58672,
+  "reservoir",
+  "Chase State Fishing Lake, Chase County, Kansas, United States",
+  "Chase State Fishing Lake, Kansas"
+ ],
+ "ks-cowley-state-fishing-lake-waterfall": [
+  37.09785,
+  -96.80374,
+  "reservoir",
+  "Cowley State Fishing Lake, Cowley County, Kansas, United States"
+ ],
+ "ks-flint-hills-national-scenic-byway": [
+  38.66092,
+  -96.49196,
+  "administrative",
+  "Council Grove, Morris County, Kansas, United States",
+  "Council Grove, Kansas"
+ ],
+ "ks-gypsum-hills-scenic-byway": [
+  37.28113,
+  -98.58036,
+  "administrative",
+  "Medicine Lodge, Barber County, Kansas, 67104, United States",
+  "Medicine Lodge, Kansas"
+ ],
+ "ks-world-s-largest-ball-of-twine": [
+  39.50923,
+  -98.43369,
+  "attraction",
+  "World's Largest Ball of Sisal Twine, Wisconsin Street, Cawker City, Mitchell County, Kansas, 67430, United Sta"
+ ],
+ "ks-museum-of-world-treasures": [
+  37.68705,
+  -97.32789,
+  "museum",
+  "Museum of World Treasures, 835, East 1st Street North, Wichita, Sedgwick County, Kansas, 67202, United States"
+ ],
+ "ky-eagle-falls": [
+  36.84361,
+  -84.34351,
+  "waterfall",
+  "Eagle Creek Falls, McCreary County, Kentucky, 42634, United States"
+ ],
+ "ky-pinnacle-overlook": [
+  36.60528,
+  -83.66716,
+  "viewpoint",
+  "Pinnacle Overlook, Pinacle Road, Bell County, Kentucky, 37752, United States"
+ ],
+ "ky-old-frankfort-pike": [
+  38.08993,
+  -84.5997,
+  "tertiary",
+  "Old Frankfort Pike, Viley, Lexington, Fayette County, Kentucky, 40510, United States"
+ ],
+ "ky-big-south-fork-scenic-area": [
+  36.67129,
+  -84.54779,
+  "hamlet",
+  "Blue Heron, McCreary County, Kentucky, 42647, United States",
+  "Blue Heron, McCreary County, Kentucky"
+ ],
+ "la-grand-isle-state-park": [
+  29.26108,
+  -89.95304,
+  "park",
+  "Grand Isle State Park, Grand Isle, Jefferson Parish, Louisiana, United States"
+ ],
+ "la-lake-pontchartrain-waterfront": [
+  30.35472,
+  -90.07315,
+  "park",
+  "Mandeville Lakefront, Mandeville, Saint Tammany Parish, Louisiana, United States",
+  "Mandeville Lakefront, Mandeville, Louisiana"
+ ],
+ "la-cameron-creole-nature-trail": [
+  29.77078,
+  -93.45932,
+  "hamlet",
+  "Holly Beach, Cameron Parish, Louisiana, United States",
+  "Holly Beach, Louisiana"
+ ],
+ "la-bayou-teche-scenic-byway": [
+  30.27353,
+  -91.89928,
+  "administrative",
+  "Breaux Bridge, Saint Martin Parish, Louisiana, 70517, United States",
+  "Breaux Bridge, Louisiana"
+ ],
+ "la-tabasco-factory-tour": [
+  29.90978,
+  -91.90232,
+  "works",
+  "Tabasco Factory, Pepper Field Road, Avery Island, Iberia Parish, Louisiana, 70513, United States",
+  "Tabasco, Avery Island, Louisiana"
+ ],
+ "la-sci-port-discovery-center": [
+  32.51343,
+  -93.74207,
+  "museum",
+  "Sci-Port: Louisiana's Science Center, Clyde Fant Memorial Parkway, Shreveport, Caddo Parish, Louisiana, 71161,",
+  "820 Clyde Fant Parkway, Shreveport, Louisiana"
+ ],
+ "me-screw-auger-falls": [
+  44.57177,
+  -70.90273,
+  "parking",
+  "Screw Auger Falls, Bear River Road, Grafton Township, Oxford County, Maine, 04261, United States"
+ ],
+ "me-coos-canyon": [
+  44.72022,
+  -70.63224,
+  "neighbourhood",
+  "Coos Canyon, Byron, Oxford County, Maine, 04275, United States"
+ ],
+ "me-height-of-land": [
+  44.84227,
+  -70.71417,
+  "nature_reserve",
+  "Height of Land, Rangeley Plantation, Township D, Franklin County, Maine, United States"
+ ],
+ "me-maine-maritime-museum": [
+  43.89384,
+  -69.81593,
+  "museum",
+  "Maine Maritime Museum, 243, Washington Street, Bath, Sagadahoc County, Maine, 04530, United States"
+ ],
+ "me-ogunquit-marginal-way": [
+  43.2438,
+  -70.59011,
+  "footway",
+  "Marginal Way, Ogunquit, York County, Maine, 03907, United States",
+  "Marginal Way, Ogunquit"
+ ],
+ "md-great-falls-tavern-area-c-o-canal": [
+  39.0002,
+  -77.24816,
+  "office",
+  "Great Falls Tavern Visitor Center, 11710, MacArthur Boulevard, Potomac, Montgomery County, Maryland, 20854, Un",
+  "11710 MacArthur Boulevard, Potomac, Maryland"
+ ],
+ "md-annapolis-city-dock": [
+  38.97656,
+  -76.48471,
+  "pedestrian",
+  "Susan Campbell Park (City Dock), Annapolis, Anne Arundel County, Maryland, 21412, United States",
+  "City Dock, Annapolis, Maryland"
+ ],
+ "md-chesapeake-country-scenic-byway": [
+  39.209,
+  -76.06661,
+  "administrative",
+  "Chestertown, Kent County, Maryland, 21620, United States",
+  "Chestertown, Maryland"
+ ],
+ "md-sugarloaf-mountain": [
+  39.27175,
+  -77.39008,
+  "nature_reserve",
+  "Sugarloaf Mountain, 7901, Urbana, Frederick County, Maryland, 20842, United States"
+ ],
+ "ma-race-brook-falls": [
+  42.08441,
+  -73.4124,
+  "yes",
+  "Main Lodge, 864, South Undermountain Road, Sheffield, Berkshire County, Massachusetts, 01257, United States",
+  "864 South Undermountain Road, Sheffield, Massachusetts"
+ ],
+ "ma-aquinnah-cliffs": [
+  41.34835,
+  -70.83452,
+  "lighthouse",
+  "Gay Head Light, Aquinnah Circle, Aquinnah, Dukes County, Massachusetts, 02525, United States",
+  "Gay Head Light, Massachusetts"
+ ],
+ "ma-cape-cod-rail-trail": [
+  41.78607,
+  -69.99862,
+  "recreation_ground",
+  "Cape Cod Rail Trail, Namskaket, Orleans, Barnstable County, Massachusetts, United States"
+ ],
+ "ma-dr-seuss-museum": [
+  42.10416,
+  -72.5864,
+  "museum",
+  "The Amazing World of Dr. Seuss Museum, 21, Edwards Street, Quadrangle-Mattoon Street Historic District, Metro "
+ ],
+ "mi-tunnel-of-trees": [
+  45.56723,
+  -85.11312,
+  "village",
+  "Good Hart, Readmond Township, Emmet County, Michigan, 49737, United States",
+  "Good Hart, Michigan"
+ ],
+ "mi-brockway-mountain-drive": [
+  47.46804,
+  -87.90201,
+  "tertiary",
+  "Brockway Mountain Drive, Copper Harbor, Grant Township, Keweenaw County, Michigan, 49918, United States"
+ ],
+ "mi-pierce-stocking-scenic-drive": [
+  44.86054,
+  -86.05232,
+  "unclassified",
+  "Pierce Stocking Scenic Drive, Empire Township, Leelanau County, Michigan, United States"
+ ],
+ "mn-high-falls-at-grand-portage-state-park": [
+  48.00753,
+  -89.60978,
+  "nature_reserve",
+  "Grand Portage State Park, 9393, Grand Portage, Cook County, Minnesota, 55605, United States",
+  "Grand Portage State Park, Minnesota"
+ ],
+ "mn-north-shore-scenic-drive": [
+  47.02571,
+  -91.67305,
+  "administrative",
+  "Two Harbors, Lake County, Minnesota, 55616, United States",
+  "Two Harbors, Minnesota"
+ ],
+ "mn-gunflint-trail": [
+  47.76122,
+  -90.34283,
+  "secondary",
+  "Gunflint Trail, Grand Marais, Cook County, Minnesota, 55604, United States"
+ ],
+ "mn-mill-city-museum": [
+  44.9788,
+  -93.25723,
+  "museum",
+  "Mill City Museum, 704, South 2nd Street, Downtown East, Mill District, Central, Minneapolis, Hennepin County, "
+ ],
+ "ms-gulf-islands-national-seashore": [
+  30.39249,
+  -88.77139,
+  "river",
+  "Davis Bayou, Ocean Springs, Jackson County, Mississippi, United States",
+  "Davis Bayou, Ocean Springs, Mississippi"
+ ],
+ "ms-dunn-s-falls": [
+  32.22882,
+  -88.82054,
+  "camp_site",
+  "Dunn's Falls Water Park, 6890, Dunns Falls Road, Enterprise, Lauderdale County, Mississippi, 39930, United Sta"
+ ],
+ "ms-biloxi-beach": [
+  30.39442,
+  -88.90122,
+  "lighthouse",
+  "Biloxi Lighthouse, Beach Boulevard, Biloxi, Harrison County, Mississippi, 39530, United States",
+  "Biloxi Lighthouse, Biloxi"
+ ],
+ "ms-gulf-coast-scenic-byway": [
+  30.31057,
+  -89.32755,
+  "administrative",
+  "Bay St. Louis, Hancock County, Mississippi, United States",
+  "Bay St. Louis, Mississippi"
+ ],
+ "ms-grammy-museum-mississippi": [
+  33.74867,
+  -90.73098,
+  "museum",
+  "Grammy Museum Mississippi, 800, West Sunflower Road, Cleveland, Bolivar County, Mississippi, 38732, United Sta"
+ ],
+ "mo-grand-falls": [
+  37.03209,
+  -94.54203,
+  "waterfall",
+  "Grand Falls, Joplin, Newton County, Missouri, 64804, United States"
+ ],
+ "mo-rocky-falls": [
+  37.09361,
+  -91.20972,
+  "waterfall",
+  "Rocky Falls, Shannon County, Missouri, United States"
+ ],
+ "mo-hickory-canyons-natural-area": [
+  37.87164,
+  -90.30277,
+  "residential",
+  "Sprott Road, Sprott, Ste. Genevieve County, Missouri, 63670, United States",
+  "Sprott Road, Ste. Genevieve County, Missouri"
+ ],
+ "mo-katy-trail-state-park": [
+  38.98003,
+  -92.56407,
+  "administrative",
+  "Rocheport, Boone County, Missouri, United States",
+  "Rocheport, Missouri"
+ ],
+ "mo-ozark-mountain-highroad": [
+  36.67771,
+  -93.3171,
+  "motorway",
+  "Ozark Mountain Highroad, Stone County, Missouri, United States"
+ ],
+ "mt-virginia-falls": [
+  48.66093,
+  -113.61308,
+  "waterfall",
+  "Lower Virginia Falls, Glacier County, Montana, United States"
+ ],
+ "mt-st-mary-falls": [
+  48.67439,
+  -113.60865,
+  "bus_stop",
+  "Saint Mary's Falls, Saint Mary Falls Cutoff, Glacier County, Montana, United States"
+ ],
+ "mt-ousel-falls": [
+  45.24956,
+  -111.31961,
+  "tertiary",
+  "Ousel Falls Road, Big Sky Meadow Village, Big Sky, Gallatin County, Montana, 59716, United States"
+ ],
+ "mt-beartooth-highway": [
+  45.1576,
+  -109.26882,
+  "secondary",
+  "Beartooth Highway, Carbon County, Montana, 59068, United States"
+ ],
+ "mt-palisade-falls-overlook-trail": [
+  45.46939,
+  -110.93104,
+  "waterfall",
+  "Palisade Falls, Gallatin County, Montana, United States"
+ ],
+ "mt-montana-vortex": [
+  48.3858,
+  -114.06095,
+  "locality",
+  "Hungry Horse, Flathead County, Montana, United States",
+  "Hungry Horse, Montana"
+ ],
+ "ne-wildcat-hills-state-recreation-area": [
+  41.70782,
+  -103.67825,
+  "office",
+  "Wildcat Hills State Recreation Area & Nature Center, 210615, Highway 71, Gering, Scotts Bluff County, Nebraska"
+ ],
+ "ne-fort-falls": [
+  42.88365,
+  -100.44455,
+  "protected_area",
+  "Fort Niobrara National Wildlife Refuge, Cherry County, Nebraska, United States",
+  "Fort Niobrara National Wildlife Refuge, Nebraska"
+ ],
+ "ne-snake-river-falls": [
+  42.67533,
+  -100.85521,
+  "waterfall",
+  "Snake River Falls, Cherry County, Nebraska, United States"
+ ],
+ "ne-sandhills-journey-scenic-byway": [
+  41.39973,
+  -99.61395,
+  "information",
+  "Sandhills Journey Scenic Byway Visitors Center, Highway 2, Broken Bow, Custer County, Nebraska, 68822, United "
+ ],
+ "ne-pine-ridge-scenic-area": [
+  42.49441,
+  -103.47215,
+  "hamlet",
+  "Pine Ridge, Dawes County, Nebraska, United States"
+ ],
+ "ne-pony-express-station": [
+  40.93324,
+  -100.15949,
+  "museum",
+  "Pony Express Station Museum, 15th Street, Gothenburg, Dawson County, Nebraska, United States"
+ ],
+ "ne-the-archway": [
+  40.67011,
+  -99.03852,
+  "yes",
+  "The Great Platte River Road Archway, 3060, East 1st Street, Kearney, Buffalo County, Nebraska, 68847, United S"
+ ],
+ "nv-mary-jane-falls-trail": [
+  36.27412,
+  -115.67074,
+  "path",
+  "Mary Jane Falls Trail, Mount Charleston, Clark County, Nevada, United States"
+ ],
+ "nv-big-falls-trail": [
+  36.26891,
+  -115.67838,
+  "waterfall",
+  "Big Falls, Clark County, Nevada, United States"
+ ],
+ "nv-hunter-creek-falls": [
+  39.49326,
+  -119.89431,
+  "park",
+  "Michael D. Thompson Trailhead, Washoe County, Nevada, United States",
+  "Michael D Thompson Trailhead, Nevada"
+ ],
+ "nv-extraterrestrial-highway": [
+  37.70462,
+  -115.85953,
+  "primary",
+  "Extraterrestrial Highway, Rachel, Lincoln County, Nevada, United States"
+ ],
+ "nv-lamoille-canyon-scenic-byway": [
+  40.70654,
+  -115.48815,
+  "tertiary",
+  "Lamoille Canyon Road, Lamoille, Elko County, Nevada, 89828, United States"
+ ],
+ "nv-neon-museum": [
+  36.17651,
+  -115.13528,
+  "museum",
+  "Neon Museum, 770, Downtown Las Vegas, Las Vegas, Clark County, Nevada, 89101, United States"
+ ],
+ "nv-international-car-forest-of-the-last-church": [
+  37.70286,
+  -117.22983,
+  "attraction",
+  "International Car Forest, East Crystal Avenue, Goldfield, Esmeralda County, Nevada, 89013, United States"
+ ],
+ "nh-sabbaday-falls": [
+  43.99395,
+  -71.39615,
+  "waterfall",
+  "Sabbaday Falls, Waterville Valley, Grafton County, New Hampshire, United States"
+ ],
+ "nh-glen-ellis-falls": [
+  44.24389,
+  -71.2524,
+  "path",
+  "Glen Ellis Falls Trail, Jackson, Carroll County, New Hampshire, 03589, United States"
+ ],
+ "nh-cathedral-ledge": [
+  44.06234,
+  -71.16691,
+  "peak",
+  "Cathedral Ledge, Bartlett, Carroll County, New Hampshire, 03845, United States"
+ ],
+ "nh-artist-s-bluff": [
+  44.1806,
+  -71.69527,
+  "bare_rock",
+  "Artists Bluff, Bald Mtn - Artists Bluff Path, Mittersill, Franconia, Grafton County, New Hampshire, 03580, Uni",
+  "Artists Bluff, New Hampshire"
+ ],
+ "nh-fort-constitution-historic-site": [
+  43.0714,
+  -70.70943,
+  "attraction",
+  "Fort Constitution Historic Site, Sullivan Lane, Outalong, New Castle, Rockingham County, New Hampshire, 03854,"
+ ],
+ "nh-robert-frost-farm": [
+  42.91417,
+  -71.36645,
+  "house",
+  "122, Rockingham Road, Wilson, Londonderry, Rockingham County, New Hampshire, 03053, United States",
+  "122 Rockingham Road, Derry, New Hampshire"
+ ],
+ "nj-buttermilk-falls": [
+  41.13652,
+  -74.88861,
+  "waterfall",
+  "Buttermilk Falls, Walpack Township, Sussex County, New Jersey, 07875, United States",
+  "Buttermilk Falls, Walpack, New Jersey"
+ ],
+ "nj-palisades-interstate-park": [
+  40.92908,
+  -73.92628,
+  "nature_reserve",
+  "Palisades Interstate Park, Alpine, Town of Orangetown, Bergen County, New Jersey, United States"
+ ],
+ "nj-skylands-scenic-region": [
+  41.12437,
+  -74.23681,
+  "garden",
+  "New Jersey Botanical Garden, Ringwood, Passaic County, New Jersey, United States",
+  "New Jersey Botanical Garden, Ringwood"
+ ],
+ "nj-historic-cold-spring-village": [
+  38.97666,
+  -74.91201,
+  "recreation_ground",
+  "Historic Cold Spring Village, Erma, Lower Township, Cape May County, New Jersey, United States"
+ ],
+ "nm-nambe-falls": [
+  35.84629,
+  -105.90408,
+  "reservoir",
+  "Nambe Falls Reservoir, Santa Fe County, New Mexico, United States"
+ ],
+ "nm-turquoise-trail-national-scenic-byway": [
+  35.40231,
+  -106.15424,
+  "census",
+  "Madrid, Santa Fe County, New Mexico, United States",
+  "Madrid, New Mexico"
+ ],
+ "nm-enchanted-circle-scenic-byway": [
+  36.55456,
+  -105.26085,
+  "administrative",
+  "Eagle Nest, Colfax County, New Mexico, 87718, United States",
+  "Eagle Nest, New Mexico"
+ ],
+ "nm-meow-wolf-santa-fe": [
+  35.65465,
+  -105.99651,
+  "gallery",
+  "House of Eternal Return - Meow Wolf, 1352, Rufina Circle, Santa Fe, Santa Fe County, New Mexico, 87507, United"
+ ],
+ "nm-albuquerque-international-balloon-museum": [
+  35.18979,
+  -106.59812,
+  "museum",
+  "Anderson Abruzzo Balloon Museum, 9201, Balloon Museum Drive Northeast, Journal Center, Albuquerque, Bernalillo",
+  "Balloon Museum, Albuquerque"
+ ],
+ "nm-georgia-o-keeffe-museum": [
+  35.68915,
+  -105.94104,
+  "museum",
+  "Georgia O'Keeffe Museum, 217, Johnson Street, Santa Fe, Santa Fe County, New Mexico, 87501, United States"
+ ],
+ "ny-whiteface-mountain-veterans-memorial-highway": [
+  44.4002,
+  -73.84844,
+  "secondary",
+  "Whiteface Mountain Veterans Memorial Highway, North Pole, Town of Wilmington, Essex County, New York, 12997, U"
+ ],
+ "nc-looking-glass-falls": [
+  35.29622,
+  -82.76876,
+  "waterfall",
+  "Looking Glass Falls, Transylvania County, North Carolina, United States"
+ ],
+ "nc-dry-falls": [
+  35.06811,
+  -83.23846,
+  "parking",
+  "Dry Falls Parking Area, Highlands Road, Gneiss, Macon County, North Carolina, 28734, United States"
+ ],
+ "nc-whitewater-falls": [
+  35.03606,
+  -83.01777,
+  "waterfall",
+  "Upper Whitewater Falls, Jackson County, North Carolina, United States",
+  "Upper Whitewater Falls, North Carolina"
+ ],
+ "nc-triple-falls-at-dupont-state-recreational-forest": [
+  35.19843,
+  -82.61688,
+  "waterfall",
+  "Triple Falls, Transylvania County, North Carolina, 28718, United States"
+ ],
+ "nc-battleship-north-carolina": [
+  34.23654,
+  -77.95436,
+  "attraction",
+  "Battleship North Carolina, 1, Battleship Road Northeast, Wilmington, New Hanover County, North Carolina, 28401"
+ ],
+ "nc-international-civil-rights-center-and-museum": [
+  36.07176,
+  -79.79072,
+  "museum",
+  "International Civil Rights Center & Museum, 134, South Elm Street, Fisher Park, Greensboro, Guilford County, N",
+  "International Civil Rights Museum, Greensboro"
+ ],
+ "nd-painted-canyon-overlook": [
+  46.8996,
+  -103.3723,
+  "path",
+  "Painted Canyon Trail, Billings County, North Dakota, United States",
+  "Painted Canyon, North Dakota"
+ ],
+ "nd-killdeer-mountain-four-bears-scenic-byway": [
+  47.37194,
+  -102.75391,
+  "administrative",
+  "Killdeer, Dunn County, North Dakota, 58640, United States",
+  "Killdeer, North Dakota"
+ ],
+ "nd-sheyenne-river-valley-national-scenic-byway": [
+  46.92331,
+  -98.00316,
+  "administrative",
+  "Valley City, Valley Township, Barnes County, North Dakota, 58072, United States",
+  "Valley City, North Dakota"
+ ],
+ "oh-brandywine-falls": [
+  41.27686,
+  -81.53844,
+  "waterfall",
+  "Brandywine Falls, Sagamore Hills Township, Summit County, Ohio, 44067, United States"
+ ],
+ "oh-ash-cave": [
+  39.39937,
+  -82.54435,
+  "waterfall",
+  "Ash Cave, Benton Township, Hocking County, Ohio, United States"
+ ],
+ "oh-cedar-falls": [
+  39.41897,
+  -82.52485,
+  "waterfall",
+  "Cedar Falls, Benton Township, Hocking County, Ohio, United States",
+  "Cedar Falls, Hocking County, Ohio"
+ ],
+ "oh-hayden-falls": [
+  40.06809,
+  -83.10944,
+  "house",
+  "4326, Hayden Run Road, Columbus, Franklin County, Ohio, 43221, United States",
+  "4326 Hayden Run Road, Columbus, Ohio"
+ ],
+ "oh-lake-erie-coastal-ohio-trail": [
+  41.5364,
+  -82.7118,
+  "lighthouse",
+  "Marblehead Lighthouse, Lighthouse Road, Marblehead, Danbury Township, Ottawa County, Ohio, 43440, United State",
+  "Marblehead Lighthouse, Ohio"
+ ],
+ "ok-little-niagara-at-chickasaw-national-recreation-area": [
+  34.5052,
+  -96.95168,
+  "waterfall",
+  "Little Niagara Falls, Murray County, Oklahoma, 73086, United States"
+ ],
+ "ok-oklahoma-route-66-museum": [
+  35.50649,
+  -98.98691,
+  "museum",
+  "Oklahoma Route 66 Museum, 2229, West Gary Boulevard, Clinton, Custer County, Oklahoma, 73601, United States"
+ ],
+ "or-historic-columbia-river-highway": [
+  45.54075,
+  -122.38734,
+  "tertiary",
+  "East Historic Columbia River Highway, Town Center, Troutdale, Multnomah County, Oregon, 97060, United States"
+ ],
+ "or-fort-clatsop-at-lewis-and-clark-national-historical-park": [
+  46.12823,
+  -123.89849,
+  "nature_reserve",
+  "Fort Clatsop - Netul Landing - Lewis and Clark National Historical Park, Clatsop County, Oregon, United States",
+  "Fort Clatsop, Clatsop County, Oregon"
+ ],
+ "or-fort-vancouver-national-historic-site-mcloughlin-house": [
+  45.35726,
+  -122.60575,
+  "museum",
+  "McLoughlin House, 713, Center Street, McLoughlin, Oregon City, Clackamas County, Oregon, 97045, United States",
+  "McLoughlin House, Oregon City"
+ ],
+ "or-oregon-coast-aquarium": [
+  44.6171,
+  -124.04766,
+  "aquarium",
+  "Oregon Coast Aquarium, 2820, Southeast Ferry Slip Road, South Beach, Newport, Lincoln County, Oregon, 97365, U"
+ ],
+ "or-tillamook-creamery": [
+  45.48473,
+  -123.84519,
+  "house",
+  "4165, Oregon Coast Highway, Tillamook County, Oregon, 97141, United States",
+  "4165 US 101, Tillamook, Oregon"
+ ],
+ "pa-dingmans-falls": [
+  41.23077,
+  -74.8925,
+  "waterfall",
+  "Dingmans Falls, Delaware Township, Pike County, Pennsylvania, 18328, United States",
+  "Dingmans Falls, Pennsylvania"
+ ],
+ "pa-cucumber-falls": [
+  39.86278,
+  -79.5027,
+  "parking",
+  "Cucumber Falls Parking, Ohiopyle Road, Stonerville, Stewart Township, Fayette County, Pennsylvania, 15470, Uni"
+ ],
+ "ri-stepstone-falls": [
+  41.61222,
+  -71.76018,
+  "waterfall",
+  "Stepstone Falls, West Greenwich, Kent County, Rhode Island, 06373, United States"
+ ],
+ "ri-blackstone-river-state-park": [
+  41.93728,
+  -71.43382,
+  "museum",
+  "Captain Wilbur Kelly House Transportation Museum, 1075, Lower River Road, Quinnville, Albion, Lincoln, Provide",
+  "Kelly House Museum, Lincoln, Rhode Island"
+ ],
+ "ri-pawtuxet-river-waterfront": [
+  41.7652,
+  -71.39059,
+  "village",
+  "Pawtuxet, Cranston, Providence County, Rhode Island, 02905, United States",
+  "Pawtuxet Village, Rhode Island"
+ ],
+ "ri-newport-car-museum": [
+  41.56889,
+  -71.27993,
+  "museum",
+  "Newport Car Museum, 1947, West Main Road, Portsmouth, Newport County, Rhode Island, 02871, United States"
+ ],
+ "sc-raven-cliff-falls": [
+  35.10516,
+  -82.66107,
+  "waterfall",
+  "Raven Cliff Falls, Greenville County, South Carolina, United States"
+ ],
+ "sd-needles-highway": [
+  43.84183,
+  -103.55473,
+  "secondary",
+  "Needles Highway, Sylvan Lake Resort, Custer County, South Dakota, 57730, United States"
+ ],
+ "sd-peter-norbeck-scenic-byway": [
+  43.84664,
+  -103.40228,
+  "secondary",
+  "Iron Mountain Road, Custer County, South Dakota, 57751, United States",
+  "Iron Mountain Road, Custer County, South Dakota"
+ ],
+ "tn-foothills-parkway": [
+  35.63345,
+  -83.94154,
+  "peak",
+  "Look Rock, Blount County, East Tennessee, Tennessee, 37878, United States",
+  "Look Rock, Blount County, Tennessee"
+ ],
+ "tn-cherohala-skyway": [
+  35.36296,
+  -84.28725,
+  "secondary",
+  "Cherohala Skyway, Tellico Plains, Monroe County, East Tennessee, Tennessee, 37385, United States"
+ ],
+ "ut-scenic-byway-12": [
+  37.77031,
+  -111.60217,
+  "administrative",
+  "Escalante, Garfield County, Utah, 84726, United States",
+  "Escalante, Utah"
+ ],
+ "vt-camel-s-hump-state-park": [
+  44.22184,
+  -72.90344,
+  "nature_reserve",
+  "Camel's Hump State Park, Duxbury, Washington County, Vermont, United States"
+ ],
+ "va-skyline-drive": [
+  38.87173,
+  -78.20465,
+  "office",
+  "Dickey Ridge Visitor Center, Fox Hollow Trail, Warren County, Virginia, United States",
+  "Dickey Ridge Visitor Center, Virginia"
+ ],
+ "va-blue-ridge-parkway": [
+  37.22625,
+  -79.91575,
+  "secondary",
+  "Blue Ridge Parkway, Parkway Meadows, Roanoke County, Virginia, 24014, United States"
+ ],
+ "va-chesapeake-bay-bridge-tunnel": [
+  36.93482,
+  -76.12477,
+  "trunk",
+  "Chesapeake Bay Bridge-Tunnel, Hampton, Virginia, 23459, United States"
+ ],
+ "wa-north-cascades-highway": [
+  48.68726,
+  -121.23762,
+  "primary",
+  "North Cascades Highway, Newhalem, Whatcom County, Washington, 98283, United States"
+ ],
+ "wv-highland-scenic-highway": [
+  38.34118,
+  -80.17961,
+  "secondary",
+  "Highland Scenic Highway, Pocahontas County, West Virginia, 26291, United States"
+ ],
+ "wi-chequamegon-nicolet-national-forest": [
+  46.01297,
+  -91.48487,
+  "administrative",
+  "Hayward, Sawyer County, Wisconsin, United States",
+  "Hayward, Wisconsin"
+ ],
+ "wi-door-county-coastal-byway": [
+  45.15592,
+  -87.17125,
+  "administrative",
+  "Ephraim, Door County, Wisconsin, 54211, United States",
+  "Ephraim, Wisconsin"
+ ],
+ "wi-great-river-road": [
+  43.01998,
+  -91.11509,
+  "primary",
+  "Great River Road, Prairie du Chien, Crawford County, Wisconsin, 60832, United States"
+ ],
+ "wy-beartooth-highway": [
+  44.96722,
+  -109.47756,
+  "secondary",
+  "Beartooth Highway, Park County, Wyoming, United States"
+ ],
+ "wy-chief-joseph-scenic-byway": [
+  44.74288,
+  -109.38282,
+  "yes",
+  "Dead Indian Pass, Park County, Wyoming, United States",
+  "Dead Indian Pass, Wyoming"
+ ],
+ "sc-spoonauger-falls": [
+  34.97461,
+  -83.10978,
+  "waterfall",
+  "Spoonauger Falls, Oconee County, South Carolina, United States"
+ ],
+ "sc-twin-falls-at-eastatoe": [
+  35.01364,
+  -82.81836,
+  "waterfall",
+  "Twin Falls, Pickens County, South Carolina, United States"
+ ],
+ "sc-blue-ridge-escarpment-scenic-area": [
+  35.06517,
+  -82.77721,
+  "peak",
+  "Sassafras Mountain, Pickens County, South Carolina, United States",
+  "Sassafras Mountain, South Carolina"
+ ],
+ "sd-spearfish-falls": [
+  44.35183,
+  -103.93108,
+  "hotel",
+  "Spearfish Canyon Lodge, 10619, Roughlock Falls Road, Savoy, Lead, Lawrence County, South Dakota, 57754, United"
+ ],
+ "sd-roughlock-falls": [
+  44.35196,
+  -103.93192,
+  "tertiary",
+  "Roughlock Falls Road, Savoy, Lawrence County, South Dakota, 57754, United States"
+ ],
+ "sd-bridal-veil-falls": [
+  44.41649,
+  -103.88018,
+  "waterfall",
+  "Bridal Veil Falls, Lawrence County, South Dakota, United States"
+ ],
+ "sd-badlands-loop-road": [
+  43.74899,
+  -101.94175,
+  "office",
+  "Ben Reifel Visitor Center, 25216, Ben Reifel Road, Interior, Jackson County, South Dakota, 57750, United State",
+  "Ben Reifel Visitor Center, South Dakota"
+ ],
+ "tn-the-hermitage": [
+  36.21381,
+  -86.61299,
+  "park",
+  "The Hermitage, Berryville, Nashville, Davidson County, Middle Tennessee, Tennessee, United States"
+ ],
+ "tx-gorman-falls": [
+  31.05834,
+  -98.48187,
+  "waterfall",
+  "Gorman Falls, San Saba County, Texas, United States"
+ ],
+ "tx-davis-mountains-scenic-loop": [
+  30.67582,
+  -104.02058,
+  "observatory",
+  "McDonald Observatory, Jeff Davis County, Texas, United States",
+  "McDonald Observatory, Texas"
+ ],
+ "tx-santa-elena-canyon": [
+  29.1644,
+  -103.61574,
+  "path",
+  "Santa Elena Canyon Trail, Brewster County, Texas, United States",
+  "Santa Elena Canyon Trail, Brewster County, Texas"
+ ],
+ "tx-river-road-fm-170": [
+  29.26222,
+  -103.77582,
+  "hamlet",
+  "Lajitas, Brewster County, Texas, United States",
+  "Lajitas, Texas"
+ ],
+ "ut-lower-calf-creek-falls": [
+  37.82931,
+  -111.42042,
+  "waterfall",
+  "Lower Calf Creek Falls, Garfield County, Utah, United States"
+ ],
+ "ut-kanarra-falls": [
+  37.53779,
+  -113.17561,
+  "trailhead",
+  "Kanarra Creek Falls Trailhead, East 200 North Street, Kanarraville, Iron County, Utah, 84742, United States"
+ ],
+ "ut-cascade-falls": [
+  37.5025,
+  -112.75729,
+  "waterfall",
+  "Cascade Falls, Kane County, Utah, United States"
+ ],
+ "ut-bear-lake-state-park": [
+  41.96214,
+  -111.40025,
+  "service",
+  "Bear Lake State Park Marina Access, Garden City, Rich County, Utah, 84028, United States"
+ ],
+ "ut-dinosaur-national-monument": [
+  40.44055,
+  -109.30125,
+  "museum",
+  "Quarry Exhibit Hall, Fossil Discovery Trail, Uintah County, Utah, 84035, United States"
+ ],
+ "ut-homestead-crater": [
+  40.52392,
+  -111.48502,
+  "attraction",
+  "Homestead Crater, 700, Homestead Drive, Midway, Wasatch County, Utah, 84049, United States"
+ ],
+ "vt-moss-glen-falls": [
+  44.48238,
+  -72.6245,
+  "waterfall",
+  "Moss Glen Falls, Stowe, Lamoille County, Vermont, United States"
+ ],
+ "vt-texas-falls": [
+  43.93546,
+  -72.9016,
+  "waterfall",
+  "Texas Falls, Hancock, Addison County, Vermont, 05748, United States"
+ ],
+ "vt-hamilton-falls": [
+  43.13628,
+  -72.76415,
+  "waterfall",
+  "Hamilton Falls, Jamaica, Windham County, Vermont, 05359, United States"
+ ],
+ "vt-bingham-falls": [
+  44.51673,
+  -72.76604,
+  "waterfall",
+  "Bingham Falls, Stowe, Lamoille County, Vermont, 05672, United States"
+ ],
+ "vt-warren-falls": [
+  44.0955,
+  -72.86438,
+  "waterfall",
+  "Warren Falls, Warren, Washington County, Vermont, 05674, United States"
+ ],
+ "vt-scenic-route-100": [
+  44.11393,
+  -72.85554,
+  "administrative",
+  "Warren, Washington County, Vermont, 05674, United States",
+  "Warren, Washington County, Vermont"
+ ],
+ "vt-lake-champlain-waterfront": [
+  44.47656,
+  -73.22102,
+  "museum",
+  "ECHO Leahy Center for Lake Champlain, 1, College Street, Waterfront, Burlington, Chittenden County, Vermont, 0"
+ ],
+ "vt-billings-farm-museum": [
+  43.6314,
+  -72.51583,
+  "museum",
+  "Billings Farm Museum, 62, Old River Road, Woodstock Village, Woodstock, Windsor County, Vermont, 05091, United"
+ ],
+ "va-whiteoak-canyon": [
+  38.55739,
+  -78.37023,
+  "track",
+  "Whiteoak Canyon Fire Road, Madison County, Virginia, 22719, United States"
+ ],
+ "va-cascades-national-recreation-trail": [
+  37.36906,
+  -80.57451,
+  "track",
+  "Cascades National Recreation Trail, Giles County, Virginia, 24094, United States"
+ ],
+ "va-virginia-safari-park": [
+  37.67394,
+  -79.51192,
+  "gift",
+  "Virginia Safari Park Gift Shop, 229, Safari Lane, Fancy Hill, Rockbridge County, Virginia, 24578, United State"
+ ],
+ "wa-artist-point": [
+  48.8462,
+  -121.69218,
+  "viewpoint",
+  "Artist Point, Artist Ridge Trail, Whatcom County, Washington, United States"
+ ],
+ "wa-klondike-gold-rush-national-historical-park": [
+  47.59938,
+  -122.33186,
+  "museum",
+  "Klondike Gold Rush National Historical Park, 319, 2nd Avenue South, First Hill, Seattle, King County, Washingt",
+  "319 2nd Avenue South, Seattle"
+ ],
+ "wv-cathedral-falls": [
+  38.15447,
+  -81.17905,
+  "waterfall",
+  "Cathedral Falls, Gauley Bridge, Fayette County, West Virginia, 25085, United States"
+ ],
+ "wv-grandview": [
+  37.83158,
+  -81.06486,
+  "theatre",
+  "Theatre West Virginia, 4700, Grandview Road, Grandview, Beaver, Raleigh County, West Virginia, 25813, United S"
+ ],
+ "wi-big-falls-county-park": [
+  44.80856,
+  -91.28217,
+  "park",
+  "Big Falls County Park, Town of Lincoln, Eau Claire County, Wisconsin, United States"
+ ],
+ "wi-cave-point-county-park": [
+  44.93087,
+  -87.17434,
+  "nature_reserve",
+  "Cave Point County Park, Town of Sevastopol, Door County, Wisconsin, United States"
+ ],
+ "wy-lower-falls-of-the-yellowstone": [
+  44.73557,
+  -110.49095,
+  "hamlet",
+  "Canyon Village, Park County, Wyoming, United States",
+  "Canyon Village, Wyoming"
+ ],
+ "wy-popo-agie-falls": [
+  42.72167,
+  -108.88273,
+  "waterfall",
+  "Middle Fork Falls, Fremont County, Wyoming, United States"
+ ],
+ "wy-teton-park-road": [
+  43.67555,
+  -110.72338,
+  "secondary",
+  "Teton Park Road, Beaver Creek, Moose, Teton County, Wyoming, 83012, United States"
+ ],
+ "wy-snowy-range-scenic-byway": [
+  41.3273,
+  -106.25793,
+  "lake",
+  "Libby Flats Lake, Albany County, Wyoming, United States",
+  "Libby Flats, Wyoming"
+ ],
+ "id-mesa-falls": [
+  44.18757,
+  -111.32392,
+  "residential",
+  "Upper Mesa Falls Road, Fremont County, Idaho, 83420, United States",
+  "Upper Mesa Falls, Idaho"
+ ],
+ "ks-little-jerusalem-badlands-state-park": [
+  38.80371,
+  -100.93679,
+  "nature_reserve",
+  "Little Jerusalem Badlands State Park, Logan County, Kansas, United States",
+  "Little Jerusalem Badlands State Park, Kansas"
+ ],
+ "ak-glacier-bay-national-park": [
+  58.4579,
+  -135.90637,
+  "bay",
+  "Bartlett Cove, Unorganized Borough, Alaska, United States",
+  "Bartlett Cove, Alaska"
+ ],
+ "ak-katmai-national-park": [
+  58.55596,
+  -155.7789,
+  "commercial",
+  "Brooks Camp, Lake and Peninsula Borough, Alaska, United States",
+  "Brooks Camp, Alaska"
+ ],
+ "ak-wrangell-st-elias-national-park": [
+  61.9816,
+  -145.34768,
+  "locality",
+  "Copper Center, Unorganized Borough, Alaska, United States",
+  "Copper Center, Alaska"
+ ],
+ "az-petrified-forest-national-park": [
+  35.06581,
+  -109.78088,
+  "office",
+  "Painted Desert Visitor Center, Tawa Trail, Apache County, Arizona, United States",
+  "Painted Desert Visitor Center, Arizona"
+ ],
+ "co-pikes-peak": [
+  38.90632,
+  -104.97885,
+  "secondary",
+  "Pikes Peak Highway, Cascade, El Paso County, Colorado, 80809, United States",
+  "Pikes Peak Highway, Cascade, Colorado"
+ ],
+ "mn-boundary-waters-canoe-area-wilderness": [
+  47.90157,
+  -91.85725,
+  "administrative",
+  "Ely, Saint Louis County, Minnesota, 55731, United States",
+  "Ely, Minnesota"
+ ],
+ "ny-adirondack-park": [
+  44.28312,
+  -73.98283,
+  "administrative",
+  "Village of Lake Placid, Town of North Elba, Essex County, New York, 12946, United States",
+  "Lake Placid, New York"
+ ],
+ "pa-pine-creek-gorge": [
+  41.70031,
+  -77.45382,
+  "nature_reserve",
+  "Leonard Harrison State Park, Owassee, Shippen Township, Tioga County, Pennsylvania, United States",
+  "Leonard Harrison State Park, Pennsylvania"
+ ],
+ "tx-padre-island-national-seashore": [
+  27.42437,
+  -97.29901,
+  "office",
+  "Malaquite Visitor Center, 20420, Park Road 22, Corpus Christi, Kleberg County, Texas, 78418, United States",
+  "Malaquite Visitor Center, Texas"
+ ],
+ "ut-canyonlands-national-park": [
+  38.45981,
+  -109.82098,
+  "office",
+  "Canyonlands National Park Visitor Center, San Juan County, Utah, 84532, United States",
+  "Island in the Sky Visitor Center, Utah"
+ ],
+ "vt-green-mountain-national-forest": [
+  43.25384,
+  -72.89041,
+  "pond",
+  "Hapgood Pond, Peru, Bennington County, Vermont, United States",
+  "Hapgood Pond, Vermont"
+ ],
+ "wa-mount-st-helens-national-volcanic-monument": [
+  46.29446,
+  -122.82217,
+  "office",
+  "Mount Saint Helens Visitor Center, Silver Lake Wetland Haven, Silver Lake, Cowlitz County, Washington, 98645, ",
+  "Mount St. Helens Visitor Center, Washington"
+ ]
+}
