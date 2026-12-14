@@ -1,0 +1,247 @@
+# SAVE AS: places_list.txt   LOCATION: C:/MarvelApps/triphub/tools/places_list.txt
+# State | the place's page name on Wikipedia. One a line. places_lookup.py reads it.
+FL|St. Andrews State Park
+FL|Ravine Gardens State Park
+FL|Silver Springs State Park
+FL|Rainbow Springs State Park
+FL|Blue Spring State Park
+FL|Myakka River State Park
+FL|Bahia Honda State Park
+FL|Weeki Wachee Springs State Park
+FL|Bok Tower Gardens
+FL|Coral Castle
+FL|Castillo de San Marcos
+FL|Dry Tortugas National Park
+FL|Devil's Millhopper Geological State Park
+FL|Wakulla Springs
+FL|Kennedy Space Center Visitor Complex
+FL|Vizcaya Museum and Gardens
+FL|Ichetucknee Springs State Park
+FL|Falling Waters State Park
+AR|Blanchard Springs Caverns
+AR|Garvan Woodland Gardens
+AR|Crystal Bridges Museum of American Art
+AR|Crater of Diamonds State Park
+AR|Petit Jean State Park
+AR|Hot Springs National Park
+AR|Thorncrown Chapel
+AR|Devil's Den State Park
+AR|Whitaker Point
+AR|Mammoth Spring State Park
+AR|Mount Magazine State Park
+AR|Plum Bayou Mounds Archeological State Park
+AR|Little Rock Central High School National Historic Site
+AR|The Old Mill (North Little Rock, Arkansas)
+AR|Buffalo National River
+AR|War Eagle Mill
+AR|Pinnacle Mountain State Park
+AR|Turpentine Creek Wildlife Refuge
+AR|Dyess, Arkansas
+AR|Lake Ouachita State Park
+TN|Cades Cove
+TN|Kuwohi
+TN|Ruby Falls
+TN|Fall Creek Falls State Park
+TN|Burgess Falls State Park
+TN|Craighead Caverns
+TN|Dollywood
+TN|National Civil Rights Museum
+TN|Graceland
+TN|Parthenon (Nashville)
+TN|Reelfoot Lake State Park
+TN|Cummins Falls State Park
+TN|Ryman Auditorium
+MO|Gateway Arch National Park
+MO|Ha Ha Tonka State Park
+MO|Meramec Caverns
+MO|Elephant Rocks State Park
+MO|Johnson's Shut-Ins State Park
+MO|Mark Twain Boyhood Home & Museum
+MO|Silver Dollar City
+MO|Fantastic Caverns
+MO|Missouri Botanical Garden
+MO|City Museum
+MO|National World War I Museum and Memorial
+MO|Dogwood Canyon Nature Park
+MO|Big Spring (Missouri)
+OK|Turner Falls
+OK|Blue Whale of Catoosa
+OK|Wichita Mountains Wildlife Refuge
+OK|Oklahoma City National Memorial
+OK|Natural Falls State Park
+OK|Beavers Bend State Park
+OK|Golden Driller
+OK|Philbrook Museum of Art
+OK|Talimena Scenic Drive
+OK|National Cowboy & Western Heritage Museum
+OK|Gloss Mountain State Park
+OK|Chickasaw National Recreation Area
+TX|Hamilton Pool Preserve
+TX|Enchanted Rock
+TX|Big Bend National Park
+TX|Cadillac Ranch
+TX|Palo Duro Canyon State Park
+TX|Alamo Mission
+TX|San Antonio River Walk
+TX|Natural Bridge Caverns
+TX|Space Center Houston
+TX|Balmorhea State Park
+TX|Caddo Lake State Park
+TX|USS Lexington (CV-16)
+TX|Dinosaur Valley State Park
+TX|McDonald Observatory
+LA|Jungle Gardens
+LA|Whitney Plantation Historic District
+LA|The National WWII Museum
+LA|Jackson Square (New Orleans)
+LA|Poverty Point
+LA|Kisatchie National Forest
+LA|Old Louisiana State Capitol
+LA|Cane River Creole National Historical Park
+LA|Chicot State Park
+LA|Lake Martin (Louisiana)
+LA|Barataria Preserve
+MS|Vicksburg National Military Park
+MS|Windsor Ruins
+MS|Elvis Presley Birthplace
+MS|Mississippi Petrified Forest
+MS|Ship Island (Mississippi)
+MS|Biloxi Light
+MS|Tishomingo State Park
+MS|Rowan Oak
+MS|Emerald Mound site
+MS|Delta Blues Museum
+MS|B.B. King Museum
+MS|Natchez Trace Parkway
+# --- Scott's 50-state list, 12/13 evening
+AL|U.S. Space & Rocket Center
+AL|Gulf State Park
+AL|Little River Canyon National Preserve
+FL|Key West
+FL|Everglades National Park
+GA|Savannah Historic District (Savannah, Georgia)
+GA|Georgia Aquarium
+GA|Helen, Georgia
+KY|Mammoth Cave National Park
+KY|Churchill Downs
+KY|Kentucky Bourbon Trail
+NC|Biltmore Estate
+NC|Cape Hatteras Light
+NC|Linn Cove Viaduct
+SC|Rainbow Row
+SC|Myrtle Beach, South Carolina
+SC|Brookgreen Gardens
+VA|Colonial Williamsburg
+VA|Luray Caverns
+VA|Shenandoah National Park
+WV|New River Gorge Bridge
+WV|Harpers Ferry National Historical Park
+WV|Blackwater Falls State Park
+IL|Chicago River
+IL|Starved Rock State Park
+IL|Chain of Rocks Bridge
+IN|Indianapolis Motor Speedway
+IN|Indiana Dunes National Park
+IN|West Baden Springs Hotel
+IA|Field of Dreams (Dyersville, Iowa)
+IA|National Mississippi River Museum & Aquarium
+IA|Amana Colonies
+KS|Monument Rocks (Kansas)
+KS|Cosmosphere
+KS|Tallgrass Prairie National Preserve
+MI|Mackinac Island
+MI|Pictured Rocks National Lakeshore
+MI|Sleeping Bear Dunes National Lakeshore
+MN|Mall of America
+MN|Split Rock Lighthouse
+MN|Voyageurs National Park
+NE|Carhenge
+NE|Chimney Rock National Historic Site
+NE|Henry Doorly Zoo and Aquarium
+ND|Theodore Roosevelt National Park
+ND|Enchanted Highway
+ND|Medora, North Dakota
+OH|Rock and Roll Hall of Fame
+OH|Hocking Hills State Park
+OH|Cedar Point
+SD|Mount Rushmore
+SD|Badlands National Park
+SD|Custer State Park
+WI|Dells of the Wisconsin River
+WI|Cana Island Light
+WI|Harley-Davidson Museum
+WI|House on the Rock
+CT|Mystic Seaport Museum
+CT|Gillette Castle State Park
+CT|Yale University
+ME|Acadia National Park
+ME|Portland Head Light
+ME|Bar Harbor, Maine
+MA|Freedom Trail
+MA|Cape Cod National Seashore
+MA|Salem Witch Museum
+NH|Mount Washington Cog Railway
+NH|Kancamagus Highway
+NH|Flume Gorge
+RI|The Breakers
+RI|Cliff Walk
+RI|Block Island
+VT|Stowe, Vermont
+VT|Quechee Gorge
+VT|Ben & Jerry's
+NY|Niagara Falls State Park
+NY|Times Square
+NY|Lake Placid, New York
+NJ|Atlantic City Boardwalk
+NJ|Cape May, New Jersey
+NJ|Grounds For Sculpture
+NJ|Lucy the Elephant
+PA|Gettysburg National Military Park
+PA|Hersheypark
+PA|Fallingwater
+DE|Rehoboth Beach, Delaware
+DE|Cape Henlopen State Park
+DE|Nemours Estate
+MD|Assateague Island National Seashore
+MD|Inner Harbor
+MD|Ocean City, Maryland
+AZ|Grand Canyon National Park
+AZ|Antelope Canyon
+AZ|Cathedral Rock
+AZ|The Thing (roadside attraction)
+NM|White Sands National Park
+NM|Carlsbad Caverns National Park
+NM|Santa Fe Plaza
+CO|Rocky Mountain National Park
+CO|Mesa Verde National Park
+CO|Garden of the Gods
+ID|Shoshone Falls
+ID|Craters of the Moon National Monument and Preserve
+ID|Lake Coeur d'Alene
+MT|Glacier National Park (U.S.)
+MT|Flathead Lake
+MT|Little Bighorn Battlefield National Monument
+NV|Las Vegas Strip
+NV|Valley of Fire State Park
+NV|Lake Tahoe–Nevada State Park
+UT|Zion National Park
+UT|Bryce Canyon National Park
+UT|Arches National Park
+WY|Yellowstone National Park
+WY|Grand Teton National Park
+WY|Devils Tower
+CA|Yosemite National Park
+CA|Golden Gate Bridge
+CA|Bixby Creek Bridge
+OR|Crater Lake National Park
+OR|Haystack Rock
+OR|Multnomah Falls
+WA|Mount Rainier National Park
+WA|Olympic National Park
+WA|Pike Place Market
+AK|Denali National Park and Preserve
+AK|Kenai Fjords National Park
+AK|Mendenhall Glacier
+HI|Hawaiʻi Volcanoes National Park
+HI|Hana Highway
+HI|USS Arizona Memorial

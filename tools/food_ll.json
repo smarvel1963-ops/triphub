@@ -1,0 +1,1372 @@
+{
+ "427 Main Ave, Brookings, SD 57006": [
+  44.30945,
+  -96.7987,
+  "census"
+ ],
+ "510 Main St, Wall, SD 57790": [
+  43.99323,
+  -102.24181,
+  "census"
+ ],
+ "133 Main St, Hill City, SD 57745": [
+  43.93355,
+  -103.57531,
+  "census"
+ ],
+ "530 6th St, Rapid City, SD 57701": [
+  44.08071,
+  -103.22701,
+  "census"
+ ],
+ "726 Main Ave S, Brookings, SD 57006": [
+  44.29801,
+  -96.79874,
+  "census"
+ ],
+ "2628 Phillips Dr, Jonesboro, AR 72401": [
+  35.80965,
+  -90.67477,
+  "census"
+ ],
+ "701 N 6th St, Blytheville, AR 72315": [
+  35.93355,
+  -89.91005,
+  "census"
+ ],
+ "424 Garrison Ave, Fort Smith, AR 72901": [
+  35.38827,
+  -94.42689,
+  "census"
+ ],
+ "105 E Harrell Dr, Russellville, AR 72802": [
+  35.3025,
+  -93.13647,
+  "census"
+ ],
+ "71 S Main St, Eureka Springs, AR 72632": [
+  36.40059,
+  -93.73953,
+  "census"
+ ],
+ "201 NW A St, Bentonville, AR 72712": [
+  36.37302,
+  -94.21027,
+  "census"
+ ],
+ "200 NE A St, Bentonville, AR 72712": [
+  36.37365,
+  -94.208,
+  "census"
+ ],
+ "2901 N College Ave, Fayetteville, AR 72703": [
+  36.10425,
+  -94.14762,
+  "census"
+ ],
+ "118 W Lafayette Blvd, Detroit, MI 48226": [
+  42.3315,
+  -83.04845,
+  "census"
+ ],
+ "422 Detroit St, Ann Arbor, MI 48104": [
+  42.2843,
+  -83.74565,
+  "census"
+ ],
+ "178 US-2, St Ignace, MI 49781": [
+  45.86373,
+  -84.73672,
+  "census"
+ ],
+ "2601 Adventureland Dr, Altoona, IA 50009": [
+  41.65858,
+  -93.49324,
+  "census"
+ ],
+ "211 N Michigan Ave, Beulah, MI 49617": [
+  44.63471,
+  -86.08943,
+  "census"
+ ],
+ "214 N Linn St, Iowa City, IA 52245": [
+  41.66376,
+  -91.53152,
+  "census"
+ ],
+ "7250 Northwest Blvd, Davenport, IA 52806": [
+  41.59357,
+  -90.61278,
+  "census"
+ ],
+ "112 2nd St E, Ottumwa, IA 52501": [
+  41.01849,
+  -92.4118,
+  "census"
+ ],
+ "336 Central Ave, Hot Springs, AR 71901": [
+  34.51493,
+  -93.05371,
+  "census"
+ ],
+ "216 Central Ave, Hot Springs, AR 71901": [
+  34.51723,
+  -93.05419,
+  "census"
+ ],
+ "1023 W Markham St, Little Rock, AR 72201": [
+  34.74953,
+  -92.28136,
+  "census"
+ ],
+ "1401 W 3rd St, Little Rock, AR 72201": [
+  34.74819,
+  -92.28624,
+  "census"
+ ],
+ "714 St Marys St, Lake Village, AR 71653": [
+  33.33004,
+  -91.2878,
+  "census"
+ ],
+ "4127 W Wedington Dr, Fayetteville, AR 72704": [
+  36.07869,
+  -94.22004,
+  "census"
+ ],
+ "2158 N Jackson, Magnolia, AR 71753": [
+  33.28671,
+  -93.23521,
+  "census"
+ ],
+ "11 Washington Ave, Miami Beach, FL 33139": [
+  25.76903,
+  -80.13529,
+  "census"
+ ],
+ "44 Highway 101 Cutoff, Mountain Home, AR 72653": [
+  36.37577,
+  -92.27217,
+  "census"
+ ],
+ "1601B Ken Thompson Pkwy, Sarasota, FL 34236": [
+  27.33265,
+  -82.5795,
+  "census"
+ ],
+ "2117 E 7th Ave, Tampa, FL 33605": [
+  27.96019,
+  -82.43534,
+  "census"
+ ],
+ "14201 AR-54, Dumas, AR 71639": [
+  33.89635,
+  -91.53465,
+  "census"
+ ],
+ "1740 Scenic Hwy 98, Destin, FL 32541": [
+  30.38447,
+  -86.45976,
+  "census"
+ ],
+ "218 Produce Row, San Antonio, TX 78207": [
+  29.42513,
+  -98.49946,
+  "census"
+ ],
+ "729 Thomas St, Key West, FL 33040": [
+  24.55221,
+  -81.80327,
+  "census"
+ ],
+ "900 E 11th St, Austin, TX 78702": [
+  30.27003,
+  -97.73131,
+  "census"
+ ],
+ "3828 Seawall Blvd, Galveston, TX 77550": [
+  29.27994,
+  -94.80339,
+  "census"
+ ],
+ "409 E Military Rd, Marion, AR 72364": [
+  35.21438,
+  -90.19467,
+  "census"
+ ],
+ "18300 RM 1826, Driftwood, TX 78619": [
+  30.13194,
+  -98.01049,
+  "census"
+ ],
+ "113 1/2 E Palace Ave, Santa Fe, NM 87501": [
+  35.68747,
+  -105.93707,
+  "census"
+ ],
+ "10500 4th St NW, Albuquerque, NM 87114": [
+  35.20612,
+  -106.6131,
+  "census"
+ ],
+ "2711 4th St NW, Albuquerque, NM 87107": [
+  35.11202,
+  -106.64644,
+  "census"
+ ],
+ "2410 Calle De San Albino, Mesilla, NM 88046": [
+  32.27421,
+  -106.79442,
+  "census"
+ ],
+ "925 S Camino Del Pueblo, Bernalillo, NM 87004": [
+  35.3274,
+  -106.53258,
+  "census"
+ ],
+ "1237 Passyunk Ave, Philadelphia, PA 19147": [
+  39.93361,
+  -75.15879,
+  "census"
+ ],
+ "129 Toddy Dr, East Earl, PA 17519": [
+  40.11736,
+  -76.03179,
+  "census"
+ ],
+ "46 18th St, Pittsburgh, PA 15222": [
+  40.4507,
+  -79.98544,
+  "census"
+ ],
+ "437 Main St, Bethlehem, PA 18018": [
+  40.61977,
+  -75.38209,
+  "census"
+ ],
+ "1929 W State St, Boise, ID 83702": [
+  43.62534,
+  -116.21385,
+  "census"
+ ],
+ "1480 Coeur D'Alene River Rd, Kingston, ID 83839": [
+  47.56149,
+  -116.25025,
+  "census"
+ ],
+ "750 Lindsay Blvd, Idaho Falls, ID 83402": [
+  43.49988,
+  -112.04722,
+  "census"
+ ],
+ "11401 N Rodney Parham Rd, Little Rock, AR 72212": [
+  34.77209,
+  -92.40019,
+  "census"
+ ],
+ "320 N Main St, Ketchum, ID 83340": [
+  43.68083,
+  -114.3644,
+  "census"
+ ],
+ "1500 Main St, Little Rock, AR 72202": [
+  34.73432,
+  -92.2731,
+  "census"
+ ],
+ "1214 Main St, Little Rock, AR 72202": [
+  34.73721,
+  -92.27253,
+  "census"
+ ],
+ "611 Frogs Landing, Hagerman, ID 83332": [
+  42.81176,
+  -114.89916,
+  "census"
+ ],
+ "201 E Markham St, Little Rock, AR 72201": [
+  34.74786,
+  -92.26903,
+  "census"
+ ],
+ "2850 Prince St, Conway, AR 72034": [
+  35.09233,
+  -92.46947,
+  "census"
+ ],
+ "17815 Chenal Pkwy, Little Rock, AR 72223": [
+  34.76833,
+  -92.45773,
+  "census"
+ ],
+ "801 Central Ave, Hot Springs, AR 71901": [
+  34.50936,
+  -93.05401,
+  "census"
+ ],
+ "723 Central Ave, Hot Springs, AR 71901": [
+  34.51011,
+  -93.05394,
+  "census"
+ ],
+ "335 W Broadway, Louisville, KY 40202": [
+  38.24606,
+  -85.75731,
+  "census"
+ ],
+ "1007 Bardstown Rd, Louisville, KY 40204": [
+  38.24007,
+  -85.72387,
+  "census"
+ ],
+ "638 Beaumont Inn Dr, Harrodsburg, KY 40330": [
+  37.7525,
+  -84.84248,
+  "census"
+ ],
+ "1225 Athens Boonesboro Rd, Winchester, KY 40391": [
+  37.9182,
+  -84.27209,
+  "census"
+ ],
+ "23 Abercorn St, Savannah, GA 31401": [
+  32.07955,
+  -81.08978,
+  "census"
+ ],
+ "228 Cornerstone Blvd, Hot Springs, AR 71913": [
+  34.46067,
+  -93.05988,
+  "census"
+ ],
+ "107 W Jones St, Savannah, GA 31401": [
+  32.07271,
+  -81.09564,
+  "census"
+ ],
+ "208 N Block Ave, Fayetteville, AR 72701": [
+  36.06486,
+  -94.16045,
+  "census"
+ ],
+ "61 North Ave NW, Atlanta, GA 30308": [
+  33.77129,
+  -84.38827,
+  "census"
+ ],
+ "5110 N Hwy 7, Hot Springs Village, AR 71909": [
+  34.65973,
+  -93.06962,
+  "census"
+ ],
+ "1164 GA-42, Jackson, GA 30233": [
+  33.30563,
+  -83.98049,
+  "census"
+ ],
+ "26 White St, Eureka Springs, AR 72632": [
+  36.40482,
+  -93.74184,
+  "census"
+ ],
+ "768 Franklin St, Dillard, GA 30537": [
+  34.96589,
+  -83.38284,
+  "census"
+ ],
+ "2501 SE 14th St, Bentonville, AR 72712": [
+  36.35658,
+  -94.18342,
+  "census"
+ ],
+ "785 AR-201, Mountain Home, AR 72653": [
+  36.35055,
+  -92.38608,
+  "census"
+ ],
+ "900 Hwy 62 E, Mountain Home, AR 72653": [
+  36.34867,
+  -92.37334,
+  "census"
+ ],
+ "515 S Gee St, Jonesboro, AR 72401": [
+  35.83831,
+  -90.72581,
+  "census"
+ ],
+ "1127 Hwy 62 E, Mountain Home, AR 72653": [
+  36.35049,
+  -92.36713,
+  "census"
+ ],
+ "1903 Grant Ave, Jonesboro, AR 72401": [
+  35.81826,
+  -90.6823,
+  "census"
+ ],
+ "1530 Post Alley, Seattle, WA 98101": [
+  47.6091,
+  -122.34095,
+  "census"
+ ],
+ "14590 NE 145th St, Woodinville, WA 98072": [
+  47.73288,
+  -122.14665,
+  "census"
+ ],
+ "1301 Alaskan Way, Seattle, WA 98101": [
+  47.60636,
+  -122.34094,
+  "census"
+ ],
+ "159 S Lincoln St Ste 1, Spokane, WA 99201": [
+  47.65518,
+  -117.42491,
+  "census"
+ ],
+ "829 Front St, Leavenworth, WA 98826": [
+  47.5952,
+  -120.66185,
+  "census"
+ ],
+ "411 SW 3rd Ave, Portland, OR 97204": [
+  45.52016,
+  -122.67459,
+  "census"
+ ],
+ "415 Sunnyside Dr, Cloquet, MN 55720": [
+  46.73503,
+  -92.46783,
+  "census"
+ ],
+ "8601 SW 24th Ave, Portland, OR 97219": [
+  45.46308,
+  -122.70219,
+  "census"
+ ],
+ "3500 Cedar Ave, Minneapolis, MN 55407": [
+  44.93949,
+  -93.24744,
+  "census"
+ ],
+ "50836 E Bay Rd, Silver Lake, OR 97638": [
+  43.05916,
+  -121.05747,
+  "census"
+ ],
+ "5461 N Shore Dr, Duluth, MN 55804": [
+  46.90834,
+  -91.87518,
+  "census"
+ ],
+ "1633 MN-61, Two Harbors, MN 55616": [
+  47.04625,
+  -91.63316,
+  "census"
+ ],
+ "249 1st St SE, Bandon, OR 97411": [
+  43.11988,
+  -124.41307,
+  "census"
+ ],
+ "219 Main St W, Wabasha, MN 55981": [
+  44.38411,
+  -92.03317,
+  "census"
+ ],
+ "113 N Jefferson Ave, El Dorado, AR 71730": [
+  33.212,
+  -92.66283,
+  "census"
+ ],
+ "2122 N State Line Ave, Texarkana, AR 71854": [
+  33.44357,
+  -94.04304,
+  "census"
+ ],
+ "1727 Brooklyn Ave, Kansas City, MO 64127": [
+  39.09147,
+  -94.55633,
+  "census"
+ ],
+ "3106 Olive St, St. Louis, MO 63103": [
+  38.63521,
+  -90.22391,
+  "census"
+ ],
+ "2305 E Malone Ave, Sikeston, MO 63801": [
+  36.8884,
+  -89.54728,
+  "census"
+ ],
+ "6116 2nd St, Imperial, MO 63052": [
+  38.36512,
+  -90.36386,
+  "census"
+ ],
+ "1622 W College St, Springfield, MO 65806": [
+  37.2085,
+  -93.3127,
+  "census"
+ ],
+ "1240 Ocean Rd, Narragansett, RI 02882": [
+  41.37295,
+  -71.48486,
+  "census"
+ ],
+ "26 Marlborough St, Newport, RI 02840": [
+  41.49129,
+  -71.31366,
+  "census"
+ ],
+ "18 Plainfield St, Providence, RI 02909": [
+  41.81653,
+  -71.44402,
+  "census"
+ ],
+ "889 Oakland Beach Ave, Warwick, RI 02889": [
+  41.68453,
+  -71.39794,
+  "census"
+ ],
+ "629 Succotash Rd, Wakefield, RI 02879": [
+  41.38611,
+  -71.5261,
+  "census"
+ ],
+ "422 Main St, Lynchburg, VA 24504": [
+  37.41864,
+  -79.14615,
+  "census"
+ ],
+ "420 Prince George St, Williamsburg, VA 23185": [
+  37.27213,
+  -76.70678,
+  "census"
+ ],
+ "8400 TN-100, Nashville, TN 37221": [
+  36.03491,
+  -86.97159,
+  "census"
+ ],
+ "164 Old Mill Ave, Pigeon Forge, TN 37863": [
+  35.78868,
+  -83.55361,
+  "census"
+ ],
+ "52 S 2nd St, Memphis, TN 38103": [
+  35.14337,
+  -90.05207,
+  "census"
+ ],
+ "1110 Market St, Chattanooga, TN 37402": [
+  35.04366,
+  -85.30928,
+  "census"
+ ],
+ "311 N Court Ave, Tucson, AZ 85701": [
+  32.22581,
+  -110.97447,
+  "census"
+ ],
+ "671 AZ-179 Ste D, Sedona, AZ 86336": [
+  34.85974,
+  -111.76237,
+  "census"
+ ],
+ "623 E Adams St, Phoenix, AZ 85004": [
+  33.44932,
+  -112.06595,
+  "census"
+ ],
+ "120 N Leroux St, Flagstaff, AZ 86001": [
+  35.19867,
+  -111.64853,
+  "census"
+ ],
+ "303 E 2nd St, Winslow, AZ 86047": [
+  35.02413,
+  -110.70026,
+  "census"
+ ],
+ "41 Union St, Boston, MA 02108": [
+  42.36126,
+  -71.05696,
+  "census"
+ ],
+ "119 Main St, Essex, MA 01929": [
+  42.63073,
+  -70.77476,
+  "census"
+ ],
+ "1125 River Rd, Calabash, NC 28467": [
+  33.88705,
+  -78.56703,
+  "census"
+ ],
+ "300 Southbridge St, Worcester, MA 01608": [
+  42.25416,
+  -71.80659,
+  "census"
+ ],
+ "733 Haywood Rd, Asheville, NC 28806": [
+  35.57777,
+  -82.59279,
+  "census"
+ ],
+ "3580 US-6, Eastham, MA 02642": [
+  41.84377,
+  -69.98319,
+  "census"
+ ],
+ "30 Main St, Stockbridge, MA 01262": [
+  42.28238,
+  -73.31273,
+  "census"
+ ],
+ "9401 Glenwood Ave, Raleigh, NC 27617": [
+  35.89794,
+  -78.76096,
+  "census"
+ ],
+ "314 North St, Bennington, VT 05201": [
+  42.88517,
+  -73.19729,
+  "census"
+ ],
+ "2226 Market St, Wheeling, WV 26003": [
+  40.05908,
+  -80.72369,
+  "census"
+ ],
+ "55 Cherry St, Burlington, VT 05401": [
+  44.47914,
+  -73.21607,
+  "census"
+ ],
+ "8 Church St, Dorset, VT 05251": [
+  43.25484,
+  -73.09901,
+  "census"
+ ],
+ "103 Keller Ave, Fayetteville, WV 25840": [
+  38.05513,
+  -81.10496,
+  "census"
+ ],
+ "284 Main St, Warren, VT 05674": [
+  44.11447,
+  -72.85572,
+  "census"
+ ],
+ "1873 US-302, Montpelier, VT 05602": [
+  44.23477,
+  -72.55421,
+  "census"
+ ],
+ "164 Shepherd Grade Rd, Shepherdstown, WV 25443": [
+  39.43679,
+  -77.80576,
+  "census"
+ ],
+ "1915 E Main Ave, Bismarck, ND 58501": [
+  46.80511,
+  -100.76253,
+  "census"
+ ],
+ "630 1st Ave N, Fargo, ND 58102": [
+  46.87688,
+  -96.7884,
+  "census"
+ ],
+ "124 N 3rd St, Grand Forks, ND 58203": [
+  47.92615,
+  -97.03197,
+  "census"
+ ],
+ "19192 CO-8, Morrison, CO 80465": [
+  39.63141,
+  -105.19287,
+  "census"
+ ],
+ "101 N Tejon St, Colorado Springs, CO 80903": [
+  38.83536,
+  -104.82334,
+  "census"
+ ],
+ "4786 Homer Spit Rd, Homer, AK 99603": [
+  59.60109,
+  -151.41066,
+  "census"
+ ],
+ "714 Santa Fe Dr, Denver, CO 80204": [
+  39.72758,
+  -104.99853,
+  "census"
+ ],
+ "1034 W 4th Ave, Anchorage, AK 99501": [
+  61.21849,
+  -149.90239,
+  "census"
+ ],
+ "1000 Osage St, Denver, CO 80204": [
+  39.73217,
+  -105.0052,
+  "census"
+ ],
+ "796 Chena Pump Rd, Fairbanks, AK 99709": [
+  64.83145,
+  -147.88653,
+  "census"
+ ],
+ "502 Nelson St, Greenville, MS 38701": [
+  33.41551,
+  -91.05624,
+  "census"
+ ],
+ "432 S Franklin St, Juneau, AK 99801": [
+  58.29726,
+  -134.40168,
+  "census"
+ ],
+ "123 W Capitol St, Jackson, MS 39201": [
+  32.30036,
+  -90.18873,
+  "census"
+ ],
+ "7501 MS-57, Ocean Springs, MS 39565": [
+  30.44802,
+  -88.71826,
+  "census"
+ ],
+ "229 5th Ave, McComb, MS 39648": [
+  31.2431,
+  -90.45744,
+  "census"
+ ],
+ "110 Rue Magnolia, Biloxi, MS 39530": [
+  30.39388,
+  -88.88887,
+  "census"
+ ],
+ "1240 N School St, Honolulu, HI 96817": [
+  21.33033,
+  -157.86491,
+  "census"
+ ],
+ "799 Poho Pl, Paia, HI 96779": [
+  20.92862,
+  -156.36737,
+  "census"
+ ],
+ "4-1489 Kuhio Hwy, Kapaa, HI 96746": [
+  22.07826,
+  -159.31566,
+  "census"
+ ],
+ "75-5828 Kahakai Rd, Kailua-Kona, HI 96740": [
+  19.6324,
+  -155.9899,
+  "census"
+ ],
+ "75-5683 Alii Dr, Kailua-Kona, HI 96740": [
+  19.6399,
+  -155.99475,
+  "census"
+ ],
+ "4917 Center St, Omaha, NE 68106": [
+  41.24147,
+  -95.98895,
+  "census"
+ ],
+ "1403 Washington Ave, New Orleans, LA 70130": [
+  29.92872,
+  -90.08425,
+  "census"
+ ],
+ "800 Decatur St, New Orleans, LA 70116": [
+  29.95758,
+  -90.06193,
+  "census"
+ ],
+ "123 N Oak St, Paxton, NE 69155": [
+  41.12373,
+  -101.35616,
+  "census"
+ ],
+ "5535 15th Ave E, Tuscaloosa, AL 35405": [
+  33.15734,
+  -87.51679,
+  "census"
+ ],
+ "304 19th St N, Bessemer, AL 35020": [
+  33.40258,
+  -86.95364,
+  "census"
+ ],
+ "1715 6th Ave SE, Decatur, AL 35601": [
+  34.57999,
+  -86.97843,
+  "census"
+ ],
+ "2985 Las Vegas Blvd S, Las Vegas, NV 89109": [
+  36.13399,
+  -115.16361,
+  "census"
+ ],
+ "605 Dauphin St, Mobile, AL 36602": [
+  30.6891,
+  -88.04958,
+  "census"
+ ],
+ "27500 Perdido Beach Blvd, Orange Beach, AL 36561": [
+  30.27717,
+  -87.557,
+  "census"
+ ],
+ "2620 Brooks St, Missoula, MT 59801": [
+  46.84679,
+  -114.02085,
+  "census"
+ ],
+ "201 Railroad St W, Missoula, MT 59802": [
+  46.87595,
+  -113.99352,
+  "census"
+ ],
+ "22 S 8th Ave, Bozeman, MT 59715": [
+  45.67905,
+  -111.04782,
+  "census"
+ ],
+ "1426 US-395 N, Gardnerville, NV 89410": [
+  38.94067,
+  -119.74861,
+  "census"
+ ],
+ "114 N 27th St, Billings, MT 59101": [
+  45.78283,
+  -108.50466,
+  "census"
+ ],
+ "246 W Silver St, Elko, NV 89801": [
+  40.82783,
+  -115.76575,
+  "census"
+ ],
+ "666 N Orleans St, Chicago, IL 60654": [
+  41.89444,
+  -87.63719,
+  "census"
+ ],
+ "439 N Wells St, Chicago, IL 60654": [
+  41.8903,
+  -87.63396,
+  "census"
+ ],
+ "514 E 3rd St, Whitefish, MT 59937": [
+  48.40971,
+  -114.33648,
+  "census"
+ ],
+ "32 N 17th St, Murphysboro, IL 62966": [
+  37.76535,
+  -89.34183,
+  "census"
+ ],
+ "2935 S 6th St, Springfield, IL 62703": [
+  39.76281,
+  -89.64844,
+  "census"
+ ],
+ "1900 S Hwy 89, Perry, UT 84302": [
+  41.47567,
+  -112.02465,
+  "census"
+ ],
+ "1376 Joliet Rd, Romeoville, IL 60446": [
+  41.67904,
+  -88.05416,
+  "census"
+ ],
+ "736 W North Temple St, Salt Lake City, UT 84116": [
+  40.7716,
+  -111.91235,
+  "census"
+ ],
+ "428 Zion Park Blvd, Springdale, UT 84767": [
+  37.1944,
+  -112.99313,
+  "census"
+ ],
+ "189 S Main St, Moab, UT 84532": [
+  38.57143,
+  -109.55072,
+  "census"
+ ],
+ "1926 Brown St, Dayton, OH 45409": [
+  39.73408,
+  -84.18047,
+  "census"
+ ],
+ "290 Ludlow Ave, Cincinnati, OH 45220": [
+  39.1434,
+  -84.51879,
+  "census"
+ ],
+ "401 S Atlantic Ave, Ocean City, MD 21842": [
+  38.3289,
+  -75.08617,
+  "census"
+ ],
+ "3106 St Clair Ave NE, Cleveland, OH 44114": [
+  41.51299,
+  -81.67136,
+  "census"
+ ],
+ "601 E Pratt St, Baltimore, MD 21202": [
+  39.28668,
+  -76.60772,
+  "census"
+ ],
+ "240 E Kossuth St, Columbus, OH 43206": [
+  39.94608,
+  -82.99082,
+  "census"
+ ],
+ "458 Forest Beach Rd, Annapolis, MD 21409": [
+  39.0042,
+  -76.45994,
+  "census"
+ ],
+ "1902 Front St, Toledo, OH 43605": [
+  41.65996,
+  -83.5025,
+  "census"
+ ],
+ "58 S Potomac St, Hagerstown, MD 21740": [
+  39.64125,
+  -77.72084,
+  "census"
+ ],
+ "1192 Sheridan Ave, Cody, WY 82414": [
+  44.52598,
+  -109.06418,
+  "census"
+ ],
+ "1506 Capitol Ave, Cheyenne, WY 82001": [
+  41.13194,
+  -104.81484,
+  "census"
+ ],
+ "130 N Cache St, Jackson, WY 83001": [
+  43.48083,
+  -110.76229,
+  "census"
+ ],
+ "240 California St, San Francisco, CA 94111": [
+  37.79335,
+  -122.39929,
+  "census"
+ ],
+ "126 Main St, Lander, WY 82520": [
+  42.49732,
+  -108.73813,
+  "census"
+ ],
+ "18 N Main St, Buffalo, WY 82834": [
+  44.34711,
+  -106.69893,
+  "census"
+ ],
+ "5010 Newport Ave, San Diego, CA 92107": [
+  32.74703,
+  -117.25123,
+  "census"
+ ],
+ "1001 N Alameda St, Los Angeles, CA 90012": [
+  34.05951,
+  -118.23684,
+  "census"
+ ],
+ "100 Madonna Rd, San Luis Obispo, CA 93405": [
+  35.26589,
+  -120.67372,
+  "census"
+ ],
+ "202 Stage Rd, Pescadero, CA 94060": [
+  37.25172,
+  -122.38281,
+  "census"
+ ],
+ "41 Water St, Wiscasset, ME 04578": [
+  44.00258,
+  -69.66423,
+  "census"
+ ],
+ "390 Commercial St, Portland, ME 04101": [
+  43.65082,
+  -70.25709,
+  "census"
+ ],
+ "22 Mill St, Freedom, ME 04941": [
+  44.52833,
+  -69.29696,
+  "census"
+ ],
+ "4629 N Port Washington Rd, Glendale, WI 53212": [
+  43.10043,
+  -87.91703,
+  "census"
+ ],
+ "10698 N Bay Shore Dr, Sister Bay, WI 54234": [
+  45.19012,
+  -87.12013,
+  "census"
+ ],
+ "5373 N Port Washington Rd, Glendale, WI 53217": [
+  43.11465,
+  -87.91679,
+  "census"
+ ],
+ "23 N Pinckney St, Madison, WI 53703": [
+  43.07567,
+  -89.38325,
+  "census"
+ ],
+ "2 N Salisbury St, West Lafayette, IN 47906": [
+  40.42271,
+  -86.9055,
+  "census"
+ ],
+ "127 S Illinois St, Indianapolis, IN 46225": [
+  39.76528,
+  -86.1599,
+  "census"
+ ],
+ "12491 County Rd 200 E, Haubstadt, IN 47639": [
+  38.17373,
+  -87.53182,
+  "census"
+ ],
+ "204 W Main St, Madison, IN 47250": [
+  38.73645,
+  -85.38099,
+  "census"
+ ],
+ "393 Third Ave, Jasper, IN 47546": [
+  38.38306,
+  -86.92282,
+  "census"
+ ],
+ "61 Lowell St, Manchester, NH 03101": [
+  42.99354,
+  -71.46127,
+  "census"
+ ],
+ "60 Main St, Ashland, NH 03217": [
+  43.69528,
+  -71.6332,
+  "census"
+ ],
+ "248 Nutting Hill Rd, Mason, NH 03048": [
+  42.77889,
+  -71.78223,
+  "census"
+ ],
+ "16 Ocean Blvd, North Hampton, NH 03862": [
+  42.95407,
+  -70.78338,
+  "census"
+ ],
+ "1047 Main St, Buffalo, NY 14209": [
+  42.90225,
+  -78.86888,
+  "census"
+ ],
+ "205 E Houston St, New York, NY 10002": [
+  40.72244,
+  -73.98723,
+  "census"
+ ],
+ "112 W Main St, Council Grove, KS 66846": [
+  38.6614,
+  -96.48952,
+  "census"
+ ],
+ "246 W Willow St, Syracuse, NY 13202": [
+  43.05245,
+  -76.15415,
+  "census"
+ ],
+ "108 N 7th St, Salina, KS 67401": [
+  38.84078,
+  -97.61023,
+  "census"
+ ],
+ "3002 W 47th Ave, Kansas City, KS 66103": [
+  39.04413,
+  -94.61782,
+  "census"
+ ],
+ "813 Mirror Lake Dr, Lake Placid, NY 12946": [
+  44.28319,
+  -73.98136,
+  "census"
+ ],
+ "10002 S Yoder Rd, Yoder, KS 67585": [
+  37.93881,
+  -97.86623,
+  "osm by hand"
+ ],
+ "320 Rehoboth Ave, Rehoboth Beach, DE 19971": [
+  38.7154,
+  -75.08665,
+  "census"
+ ],
+ "520 N Union St, Wilmington, DE 19805": [
+  39.75016,
+  -75.57231,
+  "census"
+ ],
+ "1309 S Agnew Ave, Oklahoma City, OK 73108": [
+  35.45268,
+  -97.5547,
+  "census"
+ ],
+ "20298 Coastal Hwy, Rehoboth Beach, DE 19971": [
+  38.71081,
+  -75.09835,
+  "census"
+ ],
+ "319 E Illinois Ave, Vinita, OK 74301": [
+  36.63773,
+  -95.15182,
+  "census"
+ ],
+ "300 S Choctaw Ave, El Reno, OK 73036": [
+  35.53131,
+  -97.95497,
+  "census"
+ ],
+ "26005 OK-115, Lawton, OK 73507": [
+  34.78481,
+  -98.58017,
+  "census"
+ ],
+ "1503 E 11th St, Tulsa, OK 74120": [
+  36.14795,
+  -95.97204,
+  "census"
+ ],
+ "172 Myrtle Ave, Stamford, CT 06902": [
+  41.05102,
+  -73.52722,
+  "census"
+ ],
+ "76 Queen St, Charleston, SC 29401": [
+  32.77799,
+  -79.93186,
+  "census"
+ ],
+ "157 Wooster St, New Haven, CT 06511": [
+  41.30286,
+  -72.91664,
+  "census"
+ ],
+ "261 Crown St, New Haven, CT 06511": [
+  41.30629,
+  -72.93023,
+  "census"
+ ],
+ "2734 Hemingway Hwy, Hemingway, SC 29554": [
+  33.74404,
+  -79.47397,
+  "census"
+ ],
+ "117 Pearl St, Noank, CT 06340": [
+  41.32151,
+  -71.9894,
+  "census"
+ ],
+ "1870 Bowens Island Rd, Charleston, SC 29412": [
+  32.67629,
+  -79.96126,
+  "census"
+ ],
+ "3002 N Ocean Blvd, Myrtle Beach, SC 29577": [
+  33.70816,
+  -78.86105,
+  "census"
+ ],
+ "255 John B White Sr Blvd, Spartanburg, SC 29306": [
+  34.94125,
+  -81.94312,
+  "census"
+ ],
+ "2301 Arctic Ave, Atlantic City, NJ 08401": [
+  39.35911,
+  -74.44051,
+  "census"
+ ],
+ "1063 Broad St, Bloomfield, NJ 07003": [
+  40.82821,
+  -74.18689,
+  "census"
+ ],
+ "1 West Ismailof, Halibut Cove, AK 99603": [
+  59.59537,
+  -151.24737,
+  "osm: The Saltry Restaurant, 1, Coalition Loop Trail, Kenai Peninsula Borough, Alaska, 99603, Un"
+ ],
+ "237 Jacks Resort Rd, Mountain View, AR 72560": [
+  35.95331,
+  -92.10914,
+  "its own website"
+ ],
+ "258 New Milford Turnpike, New Preston, CT 06777": [
+  41.66265,
+  -73.37057,
+  "osm: The White Horse Country Pub, 258, New Milford Turnpike, Marbledale, New Preston, Washingto"
+ ],
+ "7 Anglers Rd, Lewes, DE 19958": [
+  38.77649,
+  -75.1377,
+  "osm: Wheelhouse, 7, Anglers Road, Lewes Beach, Lewes, Sussex County, Delaware, 19958, United St"
+ ],
+ "563 Balltown Rd, Sherrill, IA 52073": [
+  42.63922,
+  -90.86662,
+  "osm by hand"
+ ],
+ "2840 W Parrish Ave, Owensboro, KY 42301": [
+  37.75678,
+  -87.14876,
+  "osm: Moonlite Restaurant, 2840, West Parrish Avenue, Owensboro, Daviess County, Kentucky, 42301"
+ ],
+ "3480 NE Evangeline Thruway, Lafayette, LA 70507": [
+  30.30624,
+  -92.02776,
+  "osm: Prejean's, 3840, Northeast Evangeline Thruway, Lafayette, Lafayette Parish, Louisiana, 705"
+ ],
+ "1833 Pierre Ave, Shreveport, LA 71103": [
+  32.49414,
+  -93.7629,
+  "osm: Herby K's, 1833, Pierre Avenue, Shreveport, Caddo Parish, Louisiana, 71103, United States"
+ ],
+ "30160 US-51, Akers, LA 70421": [
+  30.28963,
+  -90.40147,
+  "osm: Middendorf's Seafood Restaurant, 30160, Parish Road 51, Akers, Tangipahoa Parish, Louisian"
+ ],
+ "2 Western Ave, Kennebunk, ME 04043": [
+  43.36089,
+  -70.47844,
+  "osm: The Clam Shack, Western Avenue, Coopers Corner, Kennebunk, York County, Maine, 04043, Unit"
+ ],
+ "2928 Park Loop Rd, Seal Harbor, ME 04675": [
+  44.32059,
+  -68.25353,
+  "osm by hand"
+ ],
+ "6425 N Lake Shore Dr, Cross Village, MI 49723": [
+  45.64267,
+  -85.03722,
+  "osm: Legs Inn, 6425, North Lake Shore Drive, Anam'ewaatgwenh, Cross Village, Cross Village Town"
+ ],
+ "42500 Austin Hwy, Fallon, NV 89406": [
+  39.2872,
+  -118.02698,
+  "osm: Middlegate Station Bar, 42500, Austin Highway, Middlegate, Churchill County, Nevada, 89406"
+ ],
+ "301 E 4th St, Reno, NV 89512": [
+  39.53088,
+  -119.81015,
+  "osm: Louis' Basque Corner, 301, East 4th Street, Reno, Washoe County, Nevada, 89512, United Sta"
+ ],
+ "672 Sugar Hill Rd, Sugar Hill, NH 03586": [
+  44.22136,
+  -71.77494,
+  "osm: Polly's Pancake Parlor, 672, Sugar Hill Road, Sugar Hill, Grafton County, New Hampshire, 0"
+ ],
+ "500 Passaic Ave, East Newark, NJ 07029": [
+  40.75063,
+  -74.16329,
+  "osm: Tops Diner, 500, Passaic Avenue, East Newark, Hudson County, New Jersey, 07029, United Sta"
+ ],
+ "1946 Campus Dr, Hyde Park, NY 12538": [
+  41.74604,
+  -73.93313,
+  "osm: American Bounty Restaurant, 1946, Campus Drive, Town of Hyde Park, Dutchess County, New Yo"
+ ],
+ "100 Smokehouse Ln, Lexington, NC 27295": [
+  35.8341,
+  -80.26746,
+  "osm: Lexington BBQ, 100, Smokehouse Lane, Royal Park, Lexington, Davidson County, North Carolin"
+ ],
+ "4618 S Lee St, Ayden, NC 28513": [
+  35.46118,
+  -77.42338,
+  "osm: Skylight Inn BBQ, 4618, South Lee Street, Kennedy Estates, Ayden, Pitt County, North Carol"
+ ],
+ "3422 Chateau Rd, Medora, ND 58645": [
+  46.91443,
+  -103.54551,
+  "osm by hand"
+ ],
+ "89 Steinwehr Ave, Gettysburg, PA 17325": [
+  39.82276,
+  -77.23271,
+  "osm: Dobbin House, 89, Steinwehr Avenue, Gettysburg, Adams County, Pennsylvania, 17325, United "
+ ],
+ "7701 I-40, Amarillo, TX 79118": [
+  35.19379,
+  -101.75502,
+  "osm: The Big Texan Steak Ranch, 7701, East Interstate Drive, Amarillo, Potter County, Texas, 79"
+ ],
+ "20 UT-12, Boulder, UT 84716": [
+  37.90254,
+  -111.42349,
+  "osm: Hell's Backbone Grill, 20, A Journey Through Time Scenic Byway, Boulder, Garfield County, "
+ ],
+ "309 Middle St, Washington, VA 22747": [
+  38.71363,
+  -78.15963,
+  "osm: The Inn at Little Washington, Middle Street, Washington, Rappahannock County, Virginia, 22"
+ ],
+ "4675 John Marshall Hwy, Linden, VA 22642": [
+  38.91376,
+  -78.10142,
+  "osm: The Apple House, 4675, John Marshall Highway, Apple Mountain Lake, Warren County, Virginia"
+ ],
+ "408 N County Dr, Wakefield, VA 23888": [
+  36.97358,
+  -76.98903,
+  "osm: Virginia Diner, 408, North County Drive, Wakefield, Sussex County, Virginia, 23888, United"
+ ],
+ "6951 Ohio River Rd, Lesage, WV 25537": [
+  38.50652,
+  -82.29821,
+  "osm: Hillbilly Hot Dogs, Ohio River Road, Lesage, Cabell County, West Virginia, 25537, United S"
+ ],
+ "96 State Hwy 32, Thomas, WV 26292": [
+  39.14831,
+  -79.49911,
+  "osm by hand"
+ ],
+ "S2011 Ishnala Rd, Lake Delton, WI 53940": [
+  43.5755,
+  -89.80945,
+  "osm: Ishnala Supper Club, S2011, Ishnala Road, Lake Delton, Sauk County, Wisconsin, 53940, Unit"
+ ],
+ "112 19th Ave S, Nashville, TN 37203": [
+  36.15149,
+  -86.79662,
+  "osm by hand"
+ ],
+ "610 W O St, Lincoln, NE 68528": [
+  40.81413,
+  -96.72831,
+  "osm by hand"
+ ]
+}

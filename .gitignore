@@ -1,0 +1,11 @@
+# SAVE AS: .gitignore  LOCATION: C:/MarvelApps/triphub/.gitignore
+# the look-up leftovers: big photos, contact sheets and raw answers stay on the PC
+tools/work/
+tools/more/
+tools/sheet_*.jpg
+tools/found.json
+tools/sites.json
+tools/__pycache__/
+tools/cat_found.json
+tools/*.log
+tools/TripHub_*_Catalog.json

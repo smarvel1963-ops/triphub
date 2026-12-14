@@ -1,0 +1,1713 @@
+{
+ "AL1": {
+  "n": "Dreamland Bar-B-Que",
+  "a": "5535 15th Ave E, Tuscaloosa, AL 35405",
+  "u": "https://dreamlandbbq.com/",
+  "t": "Tuscaloosa"
+ },
+ "AL2": {
+  "n": "The Bright Star",
+  "a": "304 19th St N, Bessemer, AL 35020",
+  "u": "https://thebrightstar.com/",
+  "t": "Bessemer"
+ },
+ "AL3": {
+  "n": "Big Bob Gibson Bar-B-Q",
+  "a": "1715 6th Ave SE, Decatur, AL 35601",
+  "u": "https://bigbobgibson.com/",
+  "t": "Decatur"
+ },
+ "AL4": {
+  "n": "Wintzell's Oyster House",
+  "a": "605 Dauphin St, Mobile, AL 36602",
+  "u": "https://wintzellsoysterhouse.com/",
+  "t": "Mobile"
+ },
+ "AL5": {
+  "n": "The Gulf",
+  "a": "27500 Perdido Beach Blvd, Orange Beach, AL 36561",
+  "u": "https://www.thegulf.com/",
+  "t": "Orange Beach"
+ },
+ "AK1": {
+  "n": "The Chart Room",
+  "a": "4786 Homer Spit Rd, Homer, AK 99603",
+  "u": "https://www.lands-end-resort.com/",
+  "t": "Homer"
+ },
+ "AK2": {
+  "n": "The Saltry",
+  "a": "1 West Ismailof, Halibut Cove, AK 99603",
+  "u": "https://thesaltryrestaurant.com/",
+  "t": "Halibut Cove"
+ },
+ "AK3": {
+  "n": "Snow City Cafe",
+  "a": "1034 W 4th Ave, Anchorage, AK 99501",
+  "u": "https://www.snowcitycafe.com/",
+  "t": "Anchorage"
+ },
+ "AK4": {
+  "n": "The Pump House",
+  "a": "796 Chena Pump Rd, Fairbanks, AK 99709",
+  "u": "https://www.pumphouse.com/",
+  "t": "Fairbanks"
+ },
+ "AK5": {
+  "n": "Tracy's King Crab Shack",
+  "a": "432 S Franklin St, Juneau, AK 99801",
+  "u": "https://kingcrabshack.com/",
+  "t": "Juneau"
+ },
+ "AZ1": {
+  "n": "El Charro Cafe",
+  "a": "311 N Court Ave, Tucson, AZ 85701",
+  "u": "https://www.elcharrocafe.com/",
+  "t": "Tucson"
+ },
+ "AZ2": {
+  "n": "The Hudson",
+  "a": "671 AZ-179 Ste D, Sedona, AZ 86336",
+  "u": "https://www.thehudsonsedona.com/",
+  "t": "Sedona"
+ },
+ "AZ3": {
+  "n": "Pizzeria Bianco",
+  "a": "623 E Adams St, Phoenix, AZ 85004",
+  "u": "https://pizzeriabianco.com/",
+  "t": "Phoenix"
+ },
+ "AZ4": {
+  "n": "Diablo Burger",
+  "a": "120 N Leroux St, Flagstaff, AZ 86001",
+  "u": "https://www.diabloburger.com/",
+  "t": "Flagstaff"
+ },
+ "AZ5": {
+  "n": "The Turquoise Room",
+  "a": "303 E 2nd St, Winslow, AZ 86047",
+  "u": "https://theturquoiseroom.com/",
+  "t": "Winslow"
+ },
+ "AR1": {
+  "n": "Ohio Club",
+  "a": "336 Central Ave, Hot Springs, AR 71901",
+  "u": "https://theohioclub.com/",
+  "t": "Hot Springs"
+ },
+ "AR2": {
+  "n": "McClard's Bar-B-Q",
+  "a": "",
+  "u": null,
+  "t": "Hot Springs"
+ },
+ "AR3": {
+  "n": "The Pancake Shop",
+  "a": "216 Central Ave, Hot Springs, AR 71901",
+  "u": "https://www.pancakeshop.com/",
+  "t": "Hot Springs"
+ },
+ "AR4": {
+  "n": "Stoby's Restaurant",
+  "a": "",
+  "u": null,
+  "t": "Conway"
+ },
+ "AR5": {
+  "n": "Doe's Eat Place",
+  "a": "1023 W Markham St, Little Rock, AR 72201",
+  "u": "https://doeseatplacelr.com/",
+  "t": "Little Rock"
+ },
+ "AR6": {
+  "n": "Cotham's in the City",
+  "a": "1401 W 3rd St, Little Rock, AR 72201",
+  "u": "https://cothams.com/",
+  "t": "Little Rock"
+ },
+ "AR7": {
+  "n": "Jones Bar-B-Q Diner",
+  "a": "",
+  "u": null,
+  "t": "Marianna"
+ },
+ "AR8": {
+  "n": "Rhoda's Famous Hot Tamales",
+  "a": "714 St Marys St, Lake Village, AR 71653",
+  "u": null,
+  "t": "Lake Village"
+ },
+ "AR9": {
+  "n": "Catfish Hole",
+  "a": "4127 W Wedington Dr, Fayetteville, AR 72704",
+  "u": "https://www.thecatfishhole.com/",
+  "t": "Fayetteville"
+ },
+ "AR10": {
+  "n": "Herman's Ribhouse",
+  "a": "2901 N College Ave, Fayetteville, AR 72703",
+  "u": "https://hermansribhouse.com/",
+  "t": "Fayetteville"
+ },
+ "AR11": {
+  "n": "Wright's Barbecue",
+  "a": "",
+  "u": null,
+  "t": "Johnson"
+ },
+ "AR12": {
+  "n": "The Preacher's Son",
+  "a": "201 NW A St, Bentonville, AR 72712",
+  "u": "https://www.thepreachersson.com/",
+  "t": "Bentonville"
+ },
+ "AR13": {
+  "n": "The Hive",
+  "a": "200 NE A St, Bentonville, AR 72712",
+  "u": "https://www.thehivebentonville.com/",
+  "t": "Bentonville"
+ },
+ "AR14": {
+  "n": "Local Flavor Cafe",
+  "a": "71 S Main St, Eureka Springs, AR 72632",
+  "u": "https://www.localflavorcafe.net/",
+  "t": "Eureka Springs"
+ },
+ "AR15": {
+  "n": "Ed Walker's Drive-In",
+  "a": "",
+  "u": null,
+  "t": "Fort Smith"
+ },
+ "AR16": {
+  "n": "Neumeier's Rib Room",
+  "a": "424 Garrison Ave, Fort Smith, AR 72901",
+  "u": "https://www.ribroom.com/",
+  "t": "Fort Smith"
+ },
+ "AR17": {
+  "n": "Old South Restaurant",
+  "a": "105 E Harrell Dr, Russellville, AR 72802",
+  "u": "https://www.oldsouthrestaurant.net/",
+  "t": "Russellville"
+ },
+ "AR18": {
+  "n": "501 Steakhouse",
+  "a": "2628 Phillips Dr, Jonesboro, AR 72401",
+  "u": "https://501steakhouse.com/",
+  "t": "Jonesboro"
+ },
+ "AR19": {
+  "n": "Dixie Pig",
+  "a": "701 N 6th St, Blytheville, AR 72315",
+  "u": null,
+  "t": "Blytheville"
+ },
+ "AR20": {
+  "n": "Tacker's Shake Shack",
+  "a": "409 E Military Rd, Marion, AR 72364",
+  "u": "https://www.shakemarion.com/",
+  "t": "Marion"
+ },
+ "AR21": {
+  "n": "Taylor's Steakhouse",
+  "a": "14201 AR-54, Dumas, AR 71639",
+  "u": "https://www.taylorssteakhouse-dumas.com/",
+  "t": "Dumas"
+ },
+ "AR22": {
+  "n": "JoJo's Catfish Wharf",
+  "a": "237 Jacks Resort Rd, Mountain View, AR 72560",
+  "u": "https://www.jacksresort.com/",
+  "t": "Mountain View"
+ },
+ "AR23": {
+  "n": "Fred's Fish House",
+  "a": "44 Highway 101 Cutoff, Mountain Home, AR 72653",
+  "u": "https://fredsfishhousemh.com/",
+  "t": "Mountain Home"
+ },
+ "AR24": {
+  "n": "Cattleman's Steak House",
+  "a": "4018 N State Line Ave, Texarkana, AR 71854",
+  "u": null,
+  "t": "Texarkana",
+  "out": "closed for good"
+ },
+ "AR25": {
+  "n": "MuleKick",
+  "a": "2158 N Jackson, Magnolia, AR 71753",
+  "u": "https://mulekickmag.com/",
+  "t": "Magnolia"
+ },
+ "CA1": {
+  "n": "Tadich Grill",
+  "a": "240 California St, San Francisco, CA 94111",
+  "u": "https://www.tadichgrillsf.com/",
+  "t": "San Francisco"
+ },
+ "CA2": {
+  "n": "Philippe the Original",
+  "a": "1001 N Alameda St, Los Angeles, CA 90012",
+  "u": "https://www.philippes.com/",
+  "t": "Los Angeles"
+ },
+ "CA3": {
+  "n": "Hodad's",
+  "a": "5010 Newport Ave, San Diego, CA 92107",
+  "u": "https://hodadsoceanbeach.com/",
+  "t": "San Diego"
+ },
+ "CA4": {
+  "n": "Duarte's Tavern",
+  "a": "202 Stage Rd, Pescadero, CA 94060",
+  "u": "https://www.duartestavern.com/",
+  "t": "Pescadero"
+ },
+ "CA5": {
+  "n": "The Madonna Inn Copper Cafe",
+  "a": "100 Madonna Rd, San Luis Obispo, CA 93405",
+  "u": "https://www.madonnainn.com/",
+  "t": "San Luis Obispo"
+ },
+ "CO1": {
+  "n": "The Fort",
+  "a": "19192 CO-8, Morrison, CO 80465",
+  "u": "https://www.thefort.com/",
+  "t": "Morrison"
+ },
+ "CO2": {
+  "n": "El Taco de Mexico",
+  "a": "714 Santa Fe Dr, Denver, CO 80204",
+  "u": "https://eltacodemexico5280.com/",
+  "t": "Denver"
+ },
+ "CO3": {
+  "n": "The Rabbit Hole",
+  "a": "101 N Tejon St, Colorado Springs, CO 80903",
+  "u": "https://rabbitholedinner.com/",
+  "t": "Colorado Springs"
+ },
+ "CO4": {
+  "n": "The Buckhorn Exchange",
+  "a": "1000 Osage St, Denver, CO 80204",
+  "u": "https://buckhornexchange.com/",
+  "t": "Denver"
+ },
+ "CO5": {
+  "n": "The Ore House",
+  "a": "147 E College Dr, Durango, CO 81301",
+  "u": "https://www.orehouserestaurant.com/",
+  "t": "Durango",
+  "out": "closed for now, no reopening day given"
+ },
+ "CT1": {
+  "n": "Frank Pepe Pizzeria Napoletana",
+  "a": "157 Wooster St, New Haven, CT 06511",
+  "u": "https://pepespizzeria.com/",
+  "t": "New Haven"
+ },
+ "CT2": {
+  "n": "Colony Grill",
+  "a": "172 Myrtle Ave, Stamford, CT 06902",
+  "u": "https://www.colonygrill.com/",
+  "t": "Stamford"
+ },
+ "CT3": {
+  "n": "Abbott's Lobster in the Rough",
+  "a": "117 Pearl St, Noank, CT 06340",
+  "u": "https://www.abbottslobster.com/",
+  "t": "Noank"
+ },
+ "CT4": {
+  "n": "Louis' Lunch",
+  "a": "261 Crown St, New Haven, CT 06511",
+  "u": "https://louislunch.com/",
+  "t": "New Haven"
+ },
+ "CT5": {
+  "n": "The White Horse",
+  "a": "258 New Milford Turnpike, New Preston, CT 06777",
+  "u": "https://www.whitehorsecountrypub.com/",
+  "t": "New Preston"
+ },
+ "DE1": {
+  "n": "Mrs. Robino's",
+  "a": "520 N Union St, Wilmington, DE 19805",
+  "u": "https://mrsrobinos.com/",
+  "t": "Wilmington"
+ },
+ "DE2": {
+  "n": "Dogfish Head Brewings & Eats",
+  "a": "320 Rehoboth Ave, Rehoboth Beach, DE 19971",
+  "u": "https://www.dogfish.com/",
+  "t": "Rehoboth Beach"
+ },
+ "DE3": {
+  "n": "The Wheelhouse",
+  "a": "7 Anglers Rd, Lewes, DE 19958",
+  "u": "https://www.wheelhousede.com/",
+  "t": "Lewes"
+ },
+ "DE4": {
+  "n": "The House of William and Merry",
+  "a": "1336 Old Lancaster Pike, Hockessin, DE 19707",
+  "u": null,
+  "t": "Hockessin",
+  "out": "closed for good"
+ },
+ "DE5": {
+  "n": "Big Fish Grill",
+  "a": "20298 Coastal Hwy, Rehoboth Beach, DE 19971",
+  "u": "https://bigfishgrill.com/",
+  "t": "Rehoboth Beach"
+ },
+ "FL1": {
+  "n": "Joe's Stone Crab",
+  "a": "11 Washington Ave, Miami Beach, FL 33139",
+  "u": "https://joesstonecrab.com/",
+  "t": "Miami Beach"
+ },
+ "FL2": {
+  "n": "Columbia Restaurant",
+  "a": "2117 E 7th Ave, Tampa, FL 33605",
+  "u": "https://columbiarestaurant.com/",
+  "t": "Tampa"
+ },
+ "FL3": {
+  "n": "The Old Salty Dog",
+  "a": "1601B Ken Thompson Pkwy, Sarasota, FL 34236",
+  "u": "https://theoldsaltydog.com/",
+  "t": "Sarasota"
+ },
+ "FL4": {
+  "n": "Blue Heaven",
+  "a": "729 Thomas St, Key West, FL 33040",
+  "u": "https://blueheavenkw.com/",
+  "t": "Key West"
+ },
+ "FL5": {
+  "n": "The Back Porch",
+  "a": "1740 Scenic Hwy 98, Destin, FL 32541",
+  "u": "https://www.theback-porch.com/",
+  "t": "Destin"
+ },
+ "GA1": {
+  "n": "The Olde Pink House",
+  "a": "23 Abercorn St, Savannah, GA 31401",
+  "u": "https://theoldepinkhouserestaurant.com/",
+  "t": "Savannah"
+ },
+ "GA2": {
+  "n": "The Varsity",
+  "a": "61 North Ave NW, Atlanta, GA 30308",
+  "u": "https://thevarsity.com/",
+  "t": "Atlanta"
+ },
+ "GA3": {
+  "n": "Mrs. Wilkes Dining Room",
+  "a": "107 W Jones St, Savannah, GA 31401",
+  "u": "https://mrswilkes.com/",
+  "t": "Savannah"
+ },
+ "GA4": {
+  "n": "Dillard House",
+  "a": "768 Franklin St, Dillard, GA 30537",
+  "u": "https://www.dillardhouse.com/",
+  "t": "Dillard"
+ },
+ "GA5": {
+  "n": "Fresh Air Barbecue",
+  "a": "1164 GA-42, Jackson, GA 30233",
+  "u": "https://www.freshairbarbecue.com/",
+  "t": "Jackson"
+ },
+ "HI1": {
+  "n": "Mama's Fish House",
+  "a": "799 Poho Pl, Paia, HI 96779",
+  "u": "https://www.mamasfishhouse.com/",
+  "t": "Paia"
+ },
+ "HI2": {
+  "n": "Helena's Hawaiian Food",
+  "a": "1240 N School St, Honolulu, HI 96817",
+  "u": "https://helenashawaiianfood.com/",
+  "t": "Honolulu"
+ },
+ "HI3": {
+  "n": "Huggo's",
+  "a": "75-5828 Kahakai Rd, Kailua-Kona, HI 96740",
+  "u": "https://huggos.com/",
+  "t": "Kailua-Kona"
+ },
+ "HI4": {
+  "n": "Kountry Kitchen",
+  "a": "4-1489 Kuhio Hwy, Kapaa, HI 96746",
+  "u": "https://kountrystylekitchen.com/",
+  "t": "Kapaa"
+ },
+ "HI5": {
+  "n": "The Fish Hopper",
+  "a": "75-5683 Alii Dr, Kailua-Kona, HI 96740",
+  "u": "https://fishhopperkona.com/",
+  "t": "Kailua-Kona"
+ },
+ "ID1": {
+  "n": "The Snake Pit",
+  "a": "1480 Coeur D'Alene River Rd, Kingston, ID 83839",
+  "u": "https://www.snakepitidaho.com/",
+  "t": "Enaville"
+ },
+ "ID2": {
+  "n": "Westside Drive In",
+  "a": "1929 W State St, Boise, ID 83702",
+  "u": "https://www.westsidedrivein.com/",
+  "t": "Boise"
+ },
+ "ID3": {
+  "n": "The Pioneer Saloon",
+  "a": "320 N Main St, Ketchum, ID 83340",
+  "u": "https://www.pioneersaloon.com/",
+  "t": "Ketchum"
+ },
+ "ID4": {
+  "n": "The Sandpiper",
+  "a": "750 Lindsay Blvd, Idaho Falls, ID 83402",
+  "u": "https://www.sandpiperidaho.com/",
+  "t": "Idaho Falls"
+ },
+ "ID5": {
+  "n": "The Snake River Grill",
+  "a": "611 Frogs Landing, Hagerman, ID 83332",
+  "u": null,
+  "t": "Hagerman"
+ },
+ "IL1": {
+  "n": "Lou Malnati's Pizzeria",
+  "a": "439 N Wells St, Chicago, IL 60654",
+  "u": "https://www.loumalnatis.com/",
+  "t": "Chicago"
+ },
+ "IL2": {
+  "n": "Mr. Beef",
+  "a": "666 N Orleans St, Chicago, IL 60654",
+  "u": "https://www.theoriginalmrbeef.com/",
+  "t": "Chicago"
+ },
+ "IL3": {
+  "n": "Cozy Dog Drive In",
+  "a": "2935 S 6th St, Springfield, IL 62703",
+  "u": "https://www.cozydogdrivein.com/",
+  "t": "Springfield"
+ },
+ "IL4": {
+  "n": "17th Street Barbecue",
+  "a": "32 N 17th St, Murphysboro, IL 62966",
+  "u": "https://17bbq.com/",
+  "t": "Murphysboro"
+ },
+ "IL5": {
+  "n": "The White Fence Farm",
+  "a": "1376 Joliet Rd, Romeoville, IL 60446",
+  "u": "https://whitefencefarm-il.com/",
+  "t": "Romeoville"
+ },
+ "IN1": {
+  "n": "St. Elmo Steak House",
+  "a": "127 S Illinois St, Indianapolis, IN 46225",
+  "u": "https://www.stelmos.com/",
+  "t": "Indianapolis"
+ },
+ "IN2": {
+  "n": "Triple XXX Family Restaurant",
+  "a": "2 N Salisbury St, West Lafayette, IN 47906",
+  "u": "https://www.triplexxxfamilyrestaurant.com/",
+  "t": "West Lafayette"
+ },
+ "IN3": {
+  "n": "Hinkle's Hamburgers",
+  "a": "204 W Main St, Madison, IN 47250",
+  "u": "https://www.hinkleburger.com/",
+  "t": "Madison"
+ },
+ "IN4": {
+  "n": "The Log Inn",
+  "a": "12491 County Rd 200 E, Haubstadt, IN 47639",
+  "u": "https://theloginn.net/",
+  "t": "Haubstadt"
+ },
+ "IN5": {
+  "n": "The Schnitzelbank",
+  "a": "393 Third Ave, Jasper, IN 47546",
+  "u": "https://www.schnitzelbank.com/",
+  "t": "Jasper"
+ },
+ "IA1": {
+  "n": "Jethro's BBQ",
+  "a": "2601 Adventureland Dr, Altoona, IA 50009",
+  "u": "https://jethrosdesmoines.com/",
+  "t": "Altoona"
+ },
+ "IA2": {
+  "n": "The Machine Shed",
+  "a": "7250 Northwest Blvd, Davenport, IA 52806",
+  "u": "https://machineshed.com/",
+  "t": "Davenport"
+ },
+ "IA3": {
+  "n": "Hamburg Inn No. 2",
+  "a": "214 N Linn St, Iowa City, IA 52245",
+  "u": "https://hamburginn2.com/",
+  "t": "Iowa City"
+ },
+ "IA4": {
+  "n": "Breitbach's Country Dining",
+  "a": "563 Balltown Rd, Sherrill, IA 52073",
+  "u": "https://breitbachscountrydining.com/",
+  "t": "Balltown"
+ },
+ "IA5": {
+  "n": "The Canteen Lunch in the Alley",
+  "a": "112 2nd St E, Ottumwa, IA 52501",
+  "u": "https://www.canteeninthealley.com/",
+  "t": "Ottumwa"
+ },
+ "KS1": {
+  "n": "Hays House",
+  "a": "112 W Main St, Council Grove, KS 66846",
+  "u": "https://www.hayshouse.com/",
+  "t": "Council Grove"
+ },
+ "KS2": {
+  "n": "Joe's Kansas City Bar-B-Que",
+  "a": "3002 W 47th Ave, Kansas City, KS 66103",
+  "u": "https://www.joeskc.com/",
+  "t": "Kansas City"
+ },
+ "KS3": {
+  "n": "The Cozy Inn",
+  "a": "108 N 7th St, Salina, KS 67401",
+  "u": "https://www.cozyburger.com/",
+  "t": "Salina"
+ },
+ "KS4": {
+  "n": "Carriage Crossing",
+  "a": "10002 S Yoder Rd, Yoder, KS 67585",
+  "u": "https://www.carriagecrossingrestaurant.com/",
+  "t": "Yoder"
+ },
+ "KS5": {
+  "n": "The Anchor",
+  "a": "1109 E Douglas Ave, Wichita, KS 67211",
+  "u": null,
+  "t": "Wichita",
+  "out": "closed for good"
+ },
+ "KY1": {
+  "n": "The Brown Hotel",
+  "a": "335 W Broadway, Louisville, KY 40202",
+  "u": "https://www.brownhotel.com/",
+  "t": "Louisville"
+ },
+ "KY2": {
+  "n": "Jack Fry's",
+  "a": "1007 Bardstown Rd, Louisville, KY 40204",
+  "u": "https://www.jackfrys.com/",
+  "t": "Louisville"
+ },
+ "KY3": {
+  "n": "Moonlite Bar-B-Q Inn",
+  "a": "2840 W Parrish Ave, Owensboro, KY 42301",
+  "u": "https://www.moonlite.com/",
+  "t": "Owensboro"
+ },
+ "KY4": {
+  "n": "Hall's on the River",
+  "a": "1225 Athens Boonesboro Rd, Winchester, KY 40391",
+  "u": "https://hallsontheriver.com/",
+  "t": "Winchester"
+ },
+ "KY5": {
+  "n": "The Beaumont Inn",
+  "a": "638 Beaumont Inn Dr, Harrodsburg, KY 40330",
+  "u": "https://www.beaumontinn.com/",
+  "t": "Harrodsburg"
+ },
+ "LA1": {
+  "n": "Cafe du Monde",
+  "a": "800 Decatur St, New Orleans, LA 70116",
+  "u": "https://cafedumonde.com/",
+  "t": "New Orleans"
+ },
+ "LA2": {
+  "n": "Commander's Palace",
+  "a": "1403 Washington Ave, New Orleans, LA 70130",
+  "u": "https://www.commanderspalace.com/",
+  "t": "New Orleans"
+ },
+ "LA3": {
+  "n": "Prejean's",
+  "a": "3480 NE Evangeline Thruway, Lafayette, LA 70507",
+  "u": "https://www.prejeans.com/",
+  "t": "Lafayette"
+ },
+ "LA4": {
+  "n": "Herby-K's",
+  "a": "1833 Pierre Ave, Shreveport, LA 71103",
+  "u": "https://www.herbyks.net/",
+  "t": "Shreveport"
+ },
+ "LA5": {
+  "n": "Middendorf's",
+  "a": "30160 US-51, Akers, LA 70421",
+  "u": "https://middendorfsrestaurant.com/",
+  "t": "Akers"
+ },
+ "ME1": {
+  "n": "Red's Eats",
+  "a": "41 Water St, Wiscasset, ME 04578",
+  "u": "https://www.redseatsmaine.com/",
+  "t": "Wiscasset"
+ },
+ "ME2": {
+  "n": "The Clam Shack",
+  "a": "2 Western Ave, Kennebunk, ME 04043",
+  "u": "https://www.theclamshack.net/",
+  "t": "Kennebunk"
+ },
+ "ME3": {
+  "n": "Becky's Diner",
+  "a": "390 Commercial St, Portland, ME 04101",
+  "u": "https://www.beckysdiner.com/",
+  "t": "Portland"
+ },
+ "ME4": {
+  "n": "Jordan Pond House",
+  "a": "2928 Park Loop Rd, Seal Harbor, ME 04675",
+  "u": "https://jordanpondhouse.com/",
+  "t": "Seal Harbor"
+ },
+ "ME5": {
+  "n": "The Lost Kitchen",
+  "a": "22 Mill St, Freedom, ME 04941",
+  "u": "https://www.findthelostkitchen.com/",
+  "t": "Freedom"
+ },
+ "MD1": {
+  "n": "Phillips Seafood",
+  "a": "601 E Pratt St, Baltimore, MD 21202",
+  "u": "https://www.phillipsseafood.com/",
+  "t": "Baltimore"
+ },
+ "MD2": {
+  "n": "Thrasher's French Fries",
+  "a": "401 S Atlantic Ave, Ocean City, MD 21842",
+  "u": "https://thrashersfries.com/",
+  "t": "Ocean City"
+ },
+ "MD3": {
+  "n": "Cantler's Riverside Inn",
+  "a": "458 Forest Beach Rd, Annapolis, MD 21409",
+  "u": "https://cantlers.com/",
+  "t": "Annapolis"
+ },
+ "MD4": {
+  "n": "The Crab Claw",
+  "a": "304 Burns St, St Michaels, MD 21663",
+  "u": null,
+  "t": "St. Michaels",
+  "out": "closed for good"
+ },
+ "MD5": {
+  "n": "Schmankerl Stube",
+  "a": "58 S Potomac St, Hagerstown, MD 21740",
+  "u": "https://www.schmankerlstube.com/",
+  "t": "Hagerstown"
+ },
+ "MA1": {
+  "n": "Union Oyster House",
+  "a": "41 Union St, Boston, MA 02108",
+  "u": "https://unionoysterhouse.com/",
+  "t": "Boston"
+ },
+ "MA2": {
+  "n": "Miss Worcester Diner",
+  "a": "300 Southbridge St, Worcester, MA 01608",
+  "u": null,
+  "t": "Worcester"
+ },
+ "MA3": {
+  "n": "Woodman's of Essex",
+  "a": "119 Main St, Essex, MA 01929",
+  "u": "https://www.woodmans.com/",
+  "t": "Essex"
+ },
+ "MA4": {
+  "n": "The Red Lion Inn",
+  "a": "30 Main St, Stockbridge, MA 01262",
+  "u": "https://www.redlioninn.com/",
+  "t": "Stockbridge"
+ },
+ "MA5": {
+  "n": "Arnold's Lobster & Clam Bar",
+  "a": "3580 US-6, Eastham, MA 02642",
+  "u": "https://www.arnoldsrestaurant.com/",
+  "t": "Eastham"
+ },
+ "MI1": {
+  "n": "Lafayette Coney Island",
+  "a": "118 W Lafayette Blvd, Detroit, MI 48226",
+  "u": null,
+  "t": "Detroit"
+ },
+ "MI2": {
+  "n": "Clyde's Drive-In",
+  "a": "178 US-2, St Ignace, MI 49781",
+  "u": null,
+  "t": "St. Ignace"
+ },
+ "MI3": {
+  "n": "Zingerman's Delicatessen",
+  "a": "422 Detroit St, Ann Arbor, MI 48104",
+  "u": "https://www.zingermansdeli.com/",
+  "t": "Ann Arbor"
+ },
+ "MI4": {
+  "n": "The Cherry Hut",
+  "a": "211 N Michigan Ave, Beulah, MI 49617",
+  "u": "https://www.cherryhut.com/",
+  "t": "Beulah"
+ },
+ "MI5": {
+  "n": "Legs Inn",
+  "a": "6425 N Lake Shore Dr, Cross Village, MI 49723",
+  "u": "https://www.legsinn.com/",
+  "t": "Cross Village"
+ },
+ "MN1": {
+  "n": "Matt's Bar",
+  "a": "3500 Cedar Ave, Minneapolis, MN 55407",
+  "u": "https://www.mattsbar.com/",
+  "t": "Minneapolis"
+ },
+ "MN2": {
+  "n": "Gordy's Hi-Hat",
+  "a": "415 Sunnyside Dr, Cloquet, MN 55720",
+  "u": "https://www.gordys-hihat.com/",
+  "t": "Cloquet"
+ },
+ "MN3": {
+  "n": "Betty's Pies",
+  "a": "1633 MN-61, Two Harbors, MN 55616",
+  "u": "https://bettyspies.com/",
+  "t": "Two Harbors"
+ },
+ "MN4": {
+  "n": "New Scenic Cafe",
+  "a": "5461 N Shore Dr, Duluth, MN 55804",
+  "u": "https://www.newsceniccafe.com/",
+  "t": "Duluth"
+ },
+ "MN5": {
+  "n": "The Olde Triangle Pub",
+  "a": "219 Main St W, Wabasha, MN 55981",
+  "u": "https://www.theoldetrianglepub.com/",
+  "t": "Wabasha"
+ },
+ "MS1": {
+  "n": "Doe's Eat Place",
+  "a": "502 Nelson St, Greenville, MS 38701",
+  "u": "https://www.doeseatplace.com/",
+  "t": "Greenville"
+ },
+ "MS2": {
+  "n": "The Shed Barbeque",
+  "a": "7501 MS-57, Ocean Springs, MS 39565",
+  "u": "https://theshedbbq.com/",
+  "t": "Ocean Springs"
+ },
+ "MS3": {
+  "n": "The Mayflower Cafe",
+  "a": "123 W Capitol St, Jackson, MS 39201",
+  "u": "https://www.themayflowercafe.com/",
+  "t": "Jackson"
+ },
+ "MS4": {
+  "n": "Mary Mahoney's Old French House",
+  "a": "110 Rue Magnolia, Biloxi, MS 39530",
+  "u": "https://marymahoneys.com/",
+  "t": "Biloxi"
+ },
+ "MS5": {
+  "n": "The Dinner Bell",
+  "a": "229 5th Ave, McComb, MS 39648",
+  "u": "https://www.thedinnerbell.net/",
+  "t": "McComb"
+ },
+ "MO1": {
+  "n": "Arthur Bryant's Barbeque",
+  "a": "1727 Brooklyn Ave, Kansas City, MO 64127",
+  "u": "https://arthurbryantsbbq.com/",
+  "t": "Kansas City"
+ },
+ "MO2": {
+  "n": "Lambert's Cafe",
+  "a": "2305 E Malone Ave, Sikeston, MO 63801",
+  "u": "https://throwedrolls.com/",
+  "t": "Sikeston"
+ },
+ "MO3": {
+  "n": "Pappy's Smokehouse",
+  "a": "3106 Olive St, St. Louis, MO 63103",
+  "u": "https://www.pappyssmokehouse.com/",
+  "t": "St. Louis"
+ },
+ "MO4": {
+  "n": "College Street Cafe",
+  "a": "1622 W College St, Springfield, MO 65806",
+  "u": "https://collegestreetcafe.com/",
+  "t": "Springfield"
+ },
+ "MO5": {
+  "n": "The Blue Owl",
+  "a": "6116 2nd St, Imperial, MO 63052",
+  "u": "https://www.theblueowl.com/",
+  "t": "Kimmswick"
+ },
+ "MT1": {
+  "n": "The Depot",
+  "a": "201 Railroad St W, Missoula, MT 59802",
+  "u": "https://www.depotmissoula.com/",
+  "t": "Missoula"
+ },
+ "MT2": {
+  "n": "The Montana Club",
+  "a": "2620 Brooks St, Missoula, MT 59801",
+  "u": "https://montanaclub.com/",
+  "t": "Missoula"
+ },
+ "MT3": {
+  "n": "The Burger Dive",
+  "a": "114 N 27th St, Billings, MT 59101",
+  "u": "https://www.theburgerdive.com/",
+  "t": "Billings"
+ },
+ "MT4": {
+  "n": "The Haufbrau House",
+  "a": "22 S 8th Ave, Bozeman, MT 59715",
+  "u": null,
+  "t": "Bozeman"
+ },
+ "MT5": {
+  "n": "The Buffalo Cafe",
+  "a": "514 E 3rd St, Whitefish, MT 59937",
+  "u": "https://www.buffalocafewhitefish.com/",
+  "t": "Whitefish"
+ },
+ "NE1": {
+  "n": "Gorat's Steak House",
+  "a": "4917 Center St, Omaha, NE 68106",
+  "u": "https://www.goratsomaha.com/",
+  "t": "Omaha"
+ },
+ "NE2": {
+  "n": "Runza",
+  "a": "610 W O St, Lincoln, NE 68528",
+  "u": "https://www.runza.com/",
+  "t": "Lincoln"
+ },
+ "NE3": {
+  "n": "Ole's Big Game Steakhouse",
+  "a": "123 N Oak St, Paxton, NE 69155",
+  "u": "https://www.olesbiggame.com/",
+  "t": "Paxton"
+ },
+ "NE4": {
+  "n": "The Peppermill Restaurant",
+  "a": "502 US-20, Valentine, NE 69201",
+  "u": null,
+  "t": "Valentine",
+  "out": "closed for good"
+ },
+ "NE5": {
+  "n": "The Lodge Restaurant",
+  "a": "516 S 2nd Ave W, Kearney, NE 68847",
+  "u": null,
+  "t": "Kearney",
+  "out": "closed for good"
+ },
+ "NV1": {
+  "n": "Peppermill Restaurant",
+  "a": "2985 Las Vegas Blvd S, Las Vegas, NV 89109",
+  "u": "https://peppermilllasvegas.com/",
+  "t": "Las Vegas"
+ },
+ "NV2": {
+  "n": "Middlegate Station",
+  "a": "42500 Austin Hwy, Fallon, NV 89406",
+  "u": "https://middlegatestation.website/",
+  "t": "Middlegate"
+ },
+ "NV3": {
+  "n": "Louis' Basque Corner",
+  "a": "301 E 4th St, Reno, NV 89512",
+  "u": "https://louisbasquecorner.com/",
+  "t": "Reno"
+ },
+ "NV4": {
+  "n": "The Star Hotel",
+  "a": "246 W Silver St, Elko, NV 89801",
+  "u": "https://www.elkostarhotel.com/",
+  "t": "Elko"
+ },
+ "NV5": {
+  "n": "JT Basque Bar & Dining Room",
+  "a": "1426 US-395 N, Gardnerville, NV 89410",
+  "u": "https://jtbasquenv.com/",
+  "t": "Gardnerville"
+ },
+ "NH1": {
+  "n": "Red Arrow Diner",
+  "a": "61 Lowell St, Manchester, NH 03101",
+  "u": "https://www.redarrowdiner.com/",
+  "t": "Manchester"
+ },
+ "NH2": {
+  "n": "Pickity Place",
+  "a": "248 Nutting Hill Rd, Mason, NH 03048",
+  "u": "https://www.pickityplace.com/",
+  "t": "Mason"
+ },
+ "NH3": {
+  "n": "The Common Man",
+  "a": "60 Main St, Ashland, NH 03217",
+  "u": "https://www.thecman.com/",
+  "t": "Ashland"
+ },
+ "NH4": {
+  "n": "The Polly's Pancake Parlor",
+  "a": "672 Sugar Hill Rd, Sugar Hill, NH 03586",
+  "u": "https://www.pollyspancakeparlor.com/",
+  "t": "Sugar Hill"
+ },
+ "NH5": {
+  "n": "The Beach Plum",
+  "a": "16 Ocean Blvd, North Hampton, NH 03862",
+  "u": "https://www.thebeachplum.net/",
+  "t": "North Hampton"
+ },
+ "NJ1": {
+  "n": "Tops Diner",
+  "a": "500 Passaic Ave, East Newark, NJ 07029",
+  "u": "https://www.thetopsdiner.com/",
+  "t": "East Newark"
+ },
+ "NJ2": {
+  "n": "Holsten's",
+  "a": "1063 Broad St, Bloomfield, NJ 07003",
+  "u": "https://holstens.com/",
+  "t": "Bloomfield"
+ },
+ "NJ3": {
+  "n": "White House Subs",
+  "a": "2301 Arctic Ave, Atlantic City, NJ 08401",
+  "u": "https://whitehousesubshop.net/",
+  "t": "Atlantic City"
+ },
+ "NJ4": {
+  "n": "The Lobster House",
+  "a": "906 Schellengers Landing Rd, Cape May, NJ 08204",
+  "u": "https://www.thelobsterhouse.com/",
+  "t": "Cape May",
+  "out": "closed for now, no reopening day given"
+ },
+ "NJ5": {
+  "n": "Santillo's Brick Oven Pizza",
+  "a": "639 S Broad St, Elizabeth, NJ 07202",
+  "u": null,
+  "t": "Elizabeth",
+  "out": "closed for good"
+ },
+ "NM1": {
+  "n": "El Pinto",
+  "a": "10500 4th St NW, Albuquerque, NM 87114",
+  "u": "https://elpinto.com/",
+  "t": "Albuquerque"
+ },
+ "NM2": {
+  "n": "The Shed",
+  "a": "113 1/2 E Palace Ave, Santa Fe, NM 87501",
+  "u": "https://sfshed.com/",
+  "t": "Santa Fe"
+ },
+ "NM3": {
+  "n": "La Posta de Mesilla",
+  "a": "2410 Calle De San Albino, Mesilla, NM 88046",
+  "u": "https://www.lapostademesilla.com/",
+  "t": "Mesilla"
+ },
+ "NM4": {
+  "n": "Mary & Tito's Cafe",
+  "a": "2711 4th St NW, Albuquerque, NM 87107",
+  "u": null,
+  "t": "Albuquerque"
+ },
+ "NM5": {
+  "n": "The Range Cafe",
+  "a": "925 S Camino Del Pueblo, Bernalillo, NM 87004",
+  "u": "https://www.rangecafe.com/",
+  "t": "Bernalillo"
+ },
+ "NY1": {
+  "n": "Katz's Delicatessen",
+  "a": "205 E Houston St, New York, NY 10002",
+  "u": "https://katzsdelicatessen.com/",
+  "t": "New York City"
+ },
+ "NY2": {
+  "n": "Anchor Bar",
+  "a": "1047 Main St, Buffalo, NY 14209",
+  "u": "https://www.anchorbar.com/",
+  "t": "Buffalo"
+ },
+ "NY3": {
+  "n": "Dinosaur Bar-B-Que",
+  "a": "246 W Willow St, Syracuse, NY 13202",
+  "u": "https://dinosaurbarbque.com/",
+  "t": "Syracuse"
+ },
+ "NY4": {
+  "n": "The Culinary Institute of America American Bounty",
+  "a": "1946 Campus Dr, Hyde Park, NY 12538",
+  "u": "https://www.americanbountyrestaurant.com/",
+  "t": "Hyde Park"
+ },
+ "NY5": {
+  "n": "The Lake Placid Pub & Brewery",
+  "a": "813 Mirror Lake Dr, Lake Placid, NY 12946",
+  "u": "https://ubuale.com/",
+  "t": "Lake Placid"
+ },
+ "NC1": {
+  "n": "Lexington Barbecue",
+  "a": "100 Smokehouse Ln, Lexington, NC 27295",
+  "u": "https://www.lexbbq.com/",
+  "t": "Lexington"
+ },
+ "NC2": {
+  "n": "Skylight Inn BBQ",
+  "a": "4618 S Lee St, Ayden, NC 28513",
+  "u": "https://www.skylightinnbbq.com/",
+  "t": "Ayden"
+ },
+ "NC3": {
+  "n": "Biscuit Head",
+  "a": "733 Haywood Rd, Asheville, NC 28806",
+  "u": "https://biscuitheads.com/",
+  "t": "Asheville"
+ },
+ "NC4": {
+  "n": "Calabash Seafood Hut",
+  "a": "1125 River Rd, Calabash, NC 28467",
+  "u": null,
+  "t": "Calabash"
+ },
+ "NC5": {
+  "n": "The Angus Barn",
+  "a": "9401 Glenwood Ave, Raleigh, NC 27617",
+  "u": "https://www.angusbarn.com/",
+  "t": "Raleigh"
+ },
+ "ND1": {
+  "n": "Kroll's Diner",
+  "a": "1915 E Main Ave, Bismarck, ND 58501",
+  "u": "https://sitdownandeat.com/",
+  "t": "Bismarck"
+ },
+ "ND2": {
+  "n": "Little Cottage Cafe",
+  "a": "2513 E Main Ave, Bismarck, ND 58501",
+  "u": null,
+  "t": "Bismarck",
+  "out": "closed for good 10/1/2025"
+ },
+ "ND3": {
+  "n": "The Pitchfork Steak Fondue",
+  "a": "3422 Chateau Rd, Medora, ND 58645",
+  "u": "https://medora.com/",
+  "t": "Medora"
+ },
+ "ND4": {
+  "n": "The Toasted Frog",
+  "a": "124 N 3rd St, Grand Forks, ND 58203",
+  "u": "https://www.toastedfrog.com/",
+  "t": "Grand Forks"
+ },
+ "ND5": {
+  "n": "The Wurst Bier Hall",
+  "a": "630 1st Ave N, Fargo, ND 58102",
+  "u": "https://wurstfargo.com/",
+  "t": "Fargo"
+ },
+ "OH1": {
+  "n": "Skyline Chili",
+  "a": "290 Ludlow Ave, Cincinnati, OH 45220",
+  "u": "https://locations.skylinechili.com/",
+  "t": "Cincinnati"
+ },
+ "OH2": {
+  "n": "The Pine Club",
+  "a": "1926 Brown St, Dayton, OH 45409",
+  "u": "https://www.thepineclub.com/",
+  "t": "Dayton"
+ },
+ "OH3": {
+  "n": "Schmidt's Sausage Haus",
+  "a": "240 E Kossuth St, Columbus, OH 43206",
+  "u": "https://www.schmidthaus.com/",
+  "t": "Columbus"
+ },
+ "OH4": {
+  "n": "Slyman's Restaurant",
+  "a": "3106 St Clair Ave NE, Cleveland, OH 44114",
+  "u": "https://www.slymans.com/",
+  "t": "Cleveland"
+ },
+ "OH5": {
+  "n": "Tony Packo's",
+  "a": "1902 Front St, Toledo, OH 43605",
+  "u": "https://www.tonypackos.com/",
+  "t": "Toledo"
+ },
+ "OK1": {
+  "n": "Cattlemen's Steakhouse",
+  "a": "1309 S Agnew Ave, Oklahoma City, OK 73108",
+  "u": "https://cattlemensrestaurant.com/",
+  "t": "Oklahoma City"
+ },
+ "OK2": {
+  "n": "Sid's Diner",
+  "a": "300 S Choctaw Ave, El Reno, OK 73036",
+  "u": "https://sidsdinerok.com/",
+  "t": "El Reno"
+ },
+ "OK3": {
+  "n": "Clanton's Cafe",
+  "a": "319 E Illinois Ave, Vinita, OK 74301",
+  "u": "https://www.clantonscafe.com/",
+  "t": "Vinita"
+ },
+ "OK4": {
+  "n": "Ike's Chili",
+  "a": "1503 E 11th St, Tulsa, OK 74120",
+  "u": "https://www.ikeschilius.com/",
+  "t": "Tulsa"
+ },
+ "OK5": {
+  "n": "The Meers Store and Restaurant",
+  "a": "26005 OK-115, Lawton, OK 73507",
+  "u": null,
+  "t": "Meers"
+ },
+ "OR1": {
+  "n": "Huber's Cafe",
+  "a": "411 SW 3rd Ave, Portland, OR 97204",
+  "u": "https://hubers.com/",
+  "t": "Portland"
+ },
+ "OR2": {
+  "n": "Mo's Seafood & Chowder",
+  "a": "",
+  "u": null,
+  "t": "Newport",
+  "out": "closed for now, no reopening day given"
+ },
+ "OR3": {
+  "n": "The Cowboy Dinner Tree",
+  "a": "50836 E Bay Rd, Silver Lake, OR 97638",
+  "u": "https://cowboydinnertree.com/",
+  "t": "Silver Lake"
+ },
+ "OR4": {
+  "n": "The Original Pancake House",
+  "a": "8601 SW 24th Ave, Portland, OR 97219",
+  "u": "https://www.originalpancakehouse.com/",
+  "t": "Portland"
+ },
+ "OR5": {
+  "n": "Bandon Fish Market",
+  "a": "249 1st St SE, Bandon, OR 97411",
+  "u": "https://www.bandonfishmarket.com/",
+  "t": "Bandon"
+ },
+ "PA1": {
+  "n": "Pat's King of Steaks",
+  "a": "1237 Passyunk Ave, Philadelphia, PA 19147",
+  "u": "https://www.patskingofsteaks.com/",
+  "t": "Philadelphia"
+ },
+ "PA2": {
+  "n": "Dobbin House Tavern",
+  "a": "89 Steinwehr Ave, Gettysburg, PA 17325",
+  "u": "https://www.dobbinhouse.com/",
+  "t": "Gettysburg"
+ },
+ "PA3": {
+  "n": "Primanti Bros.",
+  "a": "46 18th St, Pittsburgh, PA 15222",
+  "u": "https://restaurants.primantibros.com/",
+  "t": "Pittsburgh"
+ },
+ "PA4": {
+  "n": "The Shady Maple Smorgasbord",
+  "a": "129 Toddy Dr, East Earl, PA 17519",
+  "u": "https://www.shady-maple.com/",
+  "t": "East Earl"
+ },
+ "PA5": {
+  "n": "The Hotel Bethlehem Tap Room",
+  "a": "437 Main St, Bethlehem, PA 18018",
+  "u": "https://hotelbethlehem.com/",
+  "t": "Bethlehem"
+ },
+ "RI1": {
+  "n": "White Horse Tavern",
+  "a": "26 Marlborough St, Newport, RI 02840",
+  "u": "https://whitehorsenewport.com/",
+  "t": "Newport"
+ },
+ "RI2": {
+  "n": "Aunt Carrie's",
+  "a": "1240 Ocean Rd, Narragansett, RI 02882",
+  "u": "https://auntcarriesri.com/",
+  "t": "Narragansett"
+ },
+ "RI3": {
+  "n": "Iggy's Doughboys & Chowder House",
+  "a": "889 Oakland Beach Ave, Warwick, RI 02889",
+  "u": "https://iggysri.com/",
+  "t": "Warwick"
+ },
+ "RI4": {
+  "n": "Olneyville New York System",
+  "a": "18 Plainfield St, Providence, RI 02909",
+  "u": "https://www.olneyvillenewyorksystem.com/",
+  "t": "Providence"
+ },
+ "RI5": {
+  "n": "Matunuck Oyster Bar",
+  "a": "629 Succotash Rd, Wakefield, RI 02879",
+  "u": "https://www.rhodyoysters.com/",
+  "t": "South Kingstown"
+ },
+ "SC1": {
+  "n": "Husk",
+  "a": "76 Queen St, Charleston, SC 29401",
+  "u": "https://huskrestaurant.com/",
+  "t": "Charleston"
+ },
+ "SC2": {
+  "n": "Bowens Island Restaurant",
+  "a": "1870 Bowens Island Rd, Charleston, SC 29412",
+  "u": "https://bowensisland.com/",
+  "t": "Charleston"
+ },
+ "SC3": {
+  "n": "Scott's Bar-B-Que",
+  "a": "2734 Hemingway Hwy, Hemingway, SC 29554",
+  "u": null,
+  "t": "Hemingway"
+ },
+ "SC4": {
+  "n": "The Beacon Drive-In",
+  "a": "255 John B White Sr Blvd, Spartanburg, SC 29306",
+  "u": "https://beacondrivein.com/",
+  "t": "Spartanburg"
+ },
+ "SC5": {
+  "n": "Sea Captain's House",
+  "a": "3002 N Ocean Blvd, Myrtle Beach, SC 29577",
+  "u": "https://www.seacaptains.com/",
+  "t": "Myrtle Beach"
+ },
+ "SD1": {
+  "n": "Wall Drug Cafe",
+  "a": "510 Main St, Wall, SD 57790",
+  "u": "https://www.walldrug.com/",
+  "t": "Wall"
+ },
+ "SD2": {
+  "n": "Nick's Hamburger Shop",
+  "a": "427 Main Ave, Brookings, SD 57006",
+  "u": "https://www.nickshamburgers.com/",
+  "t": "Brookings"
+ },
+ "SD3": {
+  "n": "Tally's Silver Spoon",
+  "a": "530 6th St, Rapid City, SD 57701",
+  "u": "https://tallyssilverspoon.com/",
+  "t": "Rapid City"
+ },
+ "SD4": {
+  "n": "The Alpine Inn",
+  "a": "133 Main St, Hill City, SD 57745",
+  "u": "https://www.alpineinnhillcity.com/",
+  "t": "Hill City"
+ },
+ "SD5": {
+  "n": "The Pheasant Restaurant",
+  "a": "726 Main Ave S, Brookings, SD 57006",
+  "u": "https://www.pheasantrestaurant.com/",
+  "t": "Brookings"
+ },
+ "TN1": {
+  "n": "Loveless Cafe",
+  "a": "8400 TN-100, Nashville, TN 37221",
+  "u": "https://www.lovelesscafe.com/",
+  "t": "Nashville"
+ },
+ "TN2": {
+  "n": "Charlie Vergos Rendezvous",
+  "a": "52 S 2nd St, Memphis, TN 38103",
+  "u": "https://www.hogsfly.com/",
+  "t": "Memphis"
+ },
+ "TN3": {
+  "n": "The Old Mill Restaurant",
+  "a": "164 Old Mill Ave, Pigeon Forge, TN 37863",
+  "u": "https://old-mill.com/",
+  "t": "Pigeon Forge"
+ },
+ "TN4": {
+  "n": "Hattie B's Hot Chicken",
+  "a": "112 19th Ave S, Nashville, TN 37203",
+  "u": "https://hattieb.com/",
+  "t": "Nashville"
+ },
+ "TN5": {
+  "n": "The Public House",
+  "a": "1110 Market St, Chattanooga, TN 37402",
+  "u": "https://publichousechattanooga.com/",
+  "t": "Chattanooga"
+ },
+ "TX1": {
+  "n": "The Big Texan Steak Ranch",
+  "a": "7701 I-40, Amarillo, TX 79118",
+  "u": "https://bigtexan.com/",
+  "t": "Amarillo"
+ },
+ "TX2": {
+  "n": "Franklin Barbecue",
+  "a": "900 E 11th St, Austin, TX 78702",
+  "u": "https://franklinbarbecue.com/",
+  "t": "Austin"
+ },
+ "TX3": {
+  "n": "Mi Tierra Cafe y Panaderia",
+  "a": "218 Produce Row, San Antonio, TX 78207",
+  "u": "https://mitierracafe.com/",
+  "t": "San Antonio"
+ },
+ "TX4": {
+  "n": "The Salt Lick BBQ",
+  "a": "18300 RM 1826, Driftwood, TX 78619",
+  "u": "https://saltlickbbq.com/",
+  "t": "Driftwood"
+ },
+ "TX5": {
+  "n": "Gaido's Seafood Restaurant",
+  "a": "3828 Seawall Blvd, Galveston, TX 77550",
+  "u": "https://www.gaidos.com/",
+  "t": "Galveston"
+ },
+ "UT1": {
+  "n": "Red Iguana",
+  "a": "736 W North Temple St, Salt Lake City, UT 84116",
+  "u": "https://rediguana.com/",
+  "t": "Salt Lake City"
+ },
+ "UT2": {
+  "n": "Maddox Ranch House",
+  "a": "1900 S Hwy 89, Perry, UT 84302",
+  "u": "https://www.maddoxfinefood.com/",
+  "t": "Perry"
+ },
+ "UT3": {
+  "n": "Hell's Backbone Grill",
+  "a": "20 UT-12, Boulder, UT 84716",
+  "u": "https://hellsbackbonegrill.com/",
+  "t": "Boulder"
+ },
+ "UT4": {
+  "n": "The Spotted Dog",
+  "a": "428 Zion Park Blvd, Springdale, UT 84767",
+  "u": "https://flanigans.com/",
+  "t": "Springdale"
+ },
+ "UT5": {
+  "n": "The Moab Diner",
+  "a": "189 S Main St, Moab, UT 84532",
+  "u": "https://www.moabdiner.com/",
+  "t": "Moab"
+ },
+ "VT1": {
+  "n": "Blue Benn Diner",
+  "a": "314 North St, Bennington, VT 05201",
+  "u": "https://bluebenn.com/",
+  "t": "Bennington"
+ },
+ "VT2": {
+  "n": "The Dorset Inn",
+  "a": "8 Church St, Dorset, VT 05251",
+  "u": "https://www.innsofdorset.com/",
+  "t": "Dorset"
+ },
+ "VT3": {
+  "n": "Hen of the Wood",
+  "a": "55 Cherry St, Burlington, VT 05401",
+  "u": "https://henofthewood.com/",
+  "t": "Burlington"
+ },
+ "VT4": {
+  "n": "The Wayside Restaurant",
+  "a": "1873 US-302, Montpelier, VT 05602",
+  "u": "https://www.waysiderestaurant.com/",
+  "t": "Montpelier"
+ },
+ "VT5": {
+  "n": "The Warren Store",
+  "a": "284 Main St, Warren, VT 05674",
+  "u": "https://www.warrenstore.com/",
+  "t": "Warren"
+ },
+ "VA1": {
+  "n": "The Inn at Little Washington",
+  "a": "309 Middle St, Washington, VA 22747",
+  "u": "https://www.theinnatlittlewashington.com/",
+  "t": "Washington"
+ },
+ "VA2": {
+  "n": "Texas Inn",
+  "a": "422 Main St, Lynchburg, VA 24504",
+  "u": "https://texasinn.com/",
+  "t": "Lynchburg"
+ },
+ "VA3": {
+  "n": "The Apple House",
+  "a": "4675 John Marshall Hwy, Linden, VA 22642",
+  "u": "https://www.theapplehouse.net/",
+  "t": "Linden"
+ },
+ "VA4": {
+  "n": "The Virginia Diner",
+  "a": "408 N County Dr, Wakefield, VA 23888",
+  "u": "https://www.vadinerrestaurant.com/",
+  "t": "Wakefield"
+ },
+ "VA5": {
+  "n": "The Blue Talon Bistro",
+  "a": "420 Prince George St, Williamsburg, VA 23185",
+  "u": "https://bluetalonbistro.com/",
+  "t": "Williamsburg"
+ },
+ "WA1": {
+  "n": "Pike Place Chowder",
+  "a": "1530 Post Alley, Seattle, WA 98101",
+  "u": "https://www.pikeplacechowder.com/",
+  "t": "Seattle"
+ },
+ "WA2": {
+  "n": "The Crab Pot",
+  "a": "1301 Alaskan Way, Seattle, WA 98101",
+  "u": "https://thecrabpotseattle.com/",
+  "t": "Seattle"
+ },
+ "WA3": {
+  "n": "The Herbfarm",
+  "a": "14590 NE 145th St, Woodinville, WA 98072",
+  "u": "https://www.theherbfarm.com/",
+  "t": "Woodinville"
+ },
+ "WA4": {
+  "n": "Andreas Keller Restaurant",
+  "a": "829 Front St, Leavenworth, WA 98826",
+  "u": "https://andreaskellerrestaurant.com/",
+  "t": "Leavenworth"
+ },
+ "WA5": {
+  "n": "The Steam Plant Restaurant",
+  "a": "159 S Lincoln St Ste 1, Spokane, WA 99201",
+  "u": "https://www.steamplantspokane.com/",
+  "t": "Spokane"
+ },
+ "WV1": {
+  "n": "Coleman's Fish Market",
+  "a": "2226 Market St, Wheeling, WV 26003",
+  "u": "https://colemansfishmkt.com/",
+  "t": "Wheeling"
+ },
+ "WV2": {
+  "n": "Hillbilly Hot Dogs",
+  "a": "6951 Ohio River Rd, Lesage, WV 25537",
+  "u": "https://www.hillbillyhotdogs.com/",
+  "t": "Lesage"
+ },
+ "WV3": {
+  "n": "The Secret Sandwich Society",
+  "a": "103 Keller Ave, Fayetteville, WV 25840",
+  "u": "https://www.secretsandwichsociety.com/",
+  "t": "Fayetteville"
+ },
+ "WV4": {
+  "n": "The Purple Fiddle",
+  "a": "96 State Hwy 32, Thomas, WV 26292",
+  "u": "https://www.purplefiddle.com/",
+  "t": "Thomas"
+ },
+ "WV5": {
+  "n": "The Bavarian Inn",
+  "a": "164 Shepherd Grade Rd, Shepherdstown, WV 25443",
+  "u": "https://www.bavarianinnwv.com/",
+  "t": "Shepherdstown"
+ },
+ "WI1": {
+  "n": "Solly's Grille",
+  "a": "4629 N Port Washington Rd, Glendale, WI 53212",
+  "u": "https://www.sollysbutterburgers.com/",
+  "t": "Glendale"
+ },
+ "WI2": {
+  "n": "Kopp's Frozen Custard",
+  "a": "5373 N Port Washington Rd, Glendale, WI 53217",
+  "u": "https://www.kopps.com/",
+  "t": "Glendale"
+ },
+ "WI3": {
+  "n": "Al Johnson's Swedish Restaurant",
+  "a": "10698 N Bay Shore Dr, Sister Bay, WI 54234",
+  "u": "https://aljohnsons.com/",
+  "t": "Sister Bay"
+ },
+ "WI4": {
+  "n": "The Old Fashioned",
+  "a": "23 N Pinckney St, Madison, WI 53703",
+  "u": "https://theoldfashioned.com/",
+  "t": "Madison"
+ },
+ "WI5": {
+  "n": "Ishnala Supper Club",
+  "a": "S2011 Ishnala Rd, Lake Delton, WI 53940",
+  "u": "https://www.ishnala.com/",
+  "t": "Lake Delton"
+ },
+ "WY1": {
+  "n": "Irma Hotel Restaurant",
+  "a": "1192 Sheridan Ave, Cody, WY 82414",
+  "u": "https://irmahotel.com/",
+  "t": "Cody"
+ },
+ "WY2": {
+  "n": "The Bunnery",
+  "a": "130 N Cache St, Jackson, WY 83001",
+  "u": "https://bunnery.com/",
+  "t": "Jackson"
+ },
+ "WY3": {
+  "n": "The Albany",
+  "a": "1506 Capitol Ave, Cheyenne, WY 82001",
+  "u": "https://www.albanycheyenne.com/",
+  "t": "Cheyenne"
+ },
+ "WY4": {
+  "n": "The Occidental Saloon",
+  "a": "18 N Main St, Buffalo, WY 82834",
+  "u": "https://www.occidentalwyoming.com/",
+  "t": "Buffalo"
+ },
+ "WY5": {
+  "n": "The Gannett Grill",
+  "a": "126 Main St, Lander, WY 82520",
+  "u": "https://www.landerbar.com/",
+  "t": "Lander"
+ },
+ "x00": {
+  "a": "1500 Main St, Little Rock, AR 72202",
+  "u": "https://therootcafe.com/"
+ },
+ "x01": {
+  "a": "11401 N Rodney Parham Rd, Little Rock, AR 72212",
+  "u": "https://littlerockpantry.com/"
+ },
+ "x02": {
+  "a": "201 E Markham St, Little Rock, AR 72201",
+  "u": "https://thecornerlr.com/"
+ },
+ "x03": {
+  "a": "1214 Main St, Little Rock, AR 72202",
+  "u": "https://elsurstreetfoodco.com/"
+ },
+ "x06": {
+  "a": "17815 Chenal Pkwy, Little Rock, AR 72223",
+  "u": "https://locallimetaco.com/"
+ },
+ "x07": {
+  "a": "2850 Prince St, Conway, AR 72034",
+  "u": "https://tajmahalar.com/"
+ },
+ "x08": {
+  "a": "723 Central Ave, Hot Springs, AR 71901",
+  "u": "https://vault723.com/"
+ },
+ "x09": {
+  "a": "801 Central Ave, Hot Springs, AR 71901",
+  "u": "https://steinhauskeller.com/"
+ },
+ "x10": {
+  "a": "228 Cornerstone Blvd, Hot Springs, AR 71913",
+  "u": null
+ },
+ "x11": {
+  "a": "5110 N Hwy 7, Hot Springs Village, AR 71909",
+  "u": "https://homeplatecafeandbakery.com/"
+ },
+ "x12": {
+  "a": "208 N Block Ave, Fayetteville, AR 72701",
+  "u": "https://atlastherestaurant.com/"
+ },
+ "x13": {
+  "a": "2501 SE 14th St, Bentonville, AR 72712",
+  "u": "https://sushihousebentonville.com/"
+ },
+ "x14": {
+  "a": "26 White St, Eureka Springs, AR 72632",
+  "u": "https://ermilios.com/"
+ },
+ "x15": {
+  "a": "900 Hwy 62 E, Mountain Home, AR 72653",
+  "u": null
+ },
+ "x16": {
+  "a": "785 AR-201, Mountain Home, AR 72653",
+  "u": "https://cooyonsrestaurantar.com/"
+ },
+ "x17": {
+  "a": "1127 Hwy 62 E, Mountain Home, AR 72653",
+  "u": null
+ },
+ "x18": {
+  "a": "515 S Gee St, Jonesboro, AR 72401",
+  "u": "https://nativebrewworks.com/"
+ },
+ "x19": {
+  "a": "1903 Grant Ave, Jonesboro, AR 72401",
+  "u": "https://pellacafe.com/"
+ },
+ "x20": {
+  "a": "2122 N State Line Ave, Texarkana, AR 71854",
+  "u": null
+ },
+ "x21": {
+  "a": "113 N Jefferson Ave, El Dorado, AR 71730",
+  "u": "https://hellafreshkitchen.com/"
+ }
+}
