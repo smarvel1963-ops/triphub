@@ -9,6 +9,7 @@ from places_text import P, E
 from places_text50 import P50, KINDOF
 try: from places_food import FOOD, GONE                  # the restaurants (Scott's own list + the Arkansas drive-ins), checked open one by one
 except ImportError: FOOD, GONE = [], set()
+from places_food_more import FOOD_MORE                  # 1,384 more, about 25 or more in every state (12/15): open, right branch and spot checked; see food_more*.py
 OUT = os.path.join(H, "..", "places"); [os.makedirs(os.path.join(OUT, d), exist_ok=True) for d in ("p", "t")]
 SITE = {"fl-key-west": "https://www.cityofkeywest-fl.gov/", "oh-eat-skyline-chili": "https://www.skylinechili.com/", "ms-tishomingo": "https://www.mdwfp.com/parks-destinations/park/tishomingo-state-park", "ms-emerald-mound": "https://www.nps.gov/places/emerald-mound.htm", "vt-quechee": "https://www.vtstateparks.com/parks/quechee", "or-multnomah": "https://www.fs.usda.gov/r06/columbiarivergorge/recreation/multnomah-falls"}   # the page had an old address
 SITE.update({"al-barber-vintage-motorsports-museum": "https://www.barbermuseum.org/", "de-zwaanendael-museum": "https://history.delaware.gov/zwaanendael-museum/", "id-sawtooth-national-recreation-area": "https://www.fs.usda.gov/r04/sawtooth", "il-shawnee-national-forest": "https://www.fs.usda.gov/r09/shawnee", "in-mccormick-s-creek-state-park": "https://www.in.gov/dnr/state-parks/parks-lakes/mccormicks-creek-state-park/", "ky-national-corvette-museum": "https://www.corvettemuseum.org/", "la-kisatchie-national-forest": "https://www.fs.usda.gov/r08/kisatchie", "la-audubon-aquarium": "https://audubonnatureinstitute.org/aquarium", "ms-de-soto-national-forest": "https://www.fs.usda.gov/r08/mississippi", "ms-buccaneer-state-park": "https://www.mdwfp.com/parks-destinations/park/buccaneer-state-park", "ne-toadstool-geologic-park": "https://www.fs.usda.gov/r02/nebraska", "nc-linville-gorge-wilderness": "https://www.fs.usda.gov/r08/northcarolina", "nd-devils-lake": "https://www.devilslakend.com/", "oh-headlands-beach-state-park": "https://ohiodnr.gov/go-and-do/plan-a-visit/find-a-property/headlands-beach-state-park", "or-oregon-dunes-national-recreation-area": "https://www.fs.usda.gov/r06/siuslaw", "pa-allegheny-national-forest": "https://www.fs.usda.gov/r09/allegheny", "sc-south-carolina-aquarium": "https://scaquarium.org/", "vt-green-mountain-national-forest": "https://www.fs.usda.gov/r09/gmfl", "wa-mount-st-helens-national-volcanic-monument": "https://www.fs.usda.gov/r06/giffordpinchot", "wa-wallace-falls-state-park": "https://parks.wa.gov/find-parks/state-parks/wallace-falls-state-park", "wi-chequamegon-nicolet-national-forest": "https://www.fs.usda.gov/r09/chequamegon-nicolet", "wy-flaming-gorge-national-recreation-area": "https://www.fs.usda.gov/r04/ashley", "ms-delta-blues": "https://www.deltabluesmuseum.org/", "az-wupatki-national-monument": "https://www.nps.gov/wupa/", "mi-motown-museum": "https://www.motownmuseum.org/"})   # Scott's attractions: newer addresses
@@ -80,7 +81,7 @@ for pid, p in J("cat_plan.json", {}).items():
             if s[0] != 200: bad.append((pid, s))
     out.append(r)
 print(len(nospot), "attractions without a spot yet:", nospot)
-E = [(pid, "AR", *x) for pid, *x in E if pid not in GONE] + FOOD
+E = [(pid, "AR", *x) for pid, *x in E if pid not in GONE] + FOOD + FOOD_MORE
 for pid, st, kind, n, t, a, w, u, ll in E:
     r = {"id": pid, "st": st, "eat": kind, "n": n, "t": t, "a": a, "w": w, "ll": ll}
     u = SITE.get(pid) or u
@@ -96,7 +97,7 @@ keep = {r["id"] + ".webp" for r in out if "ph" in r}
 for d in ("p", "t"):
     for x in os.listdir(os.path.join(OUT, d)):
         if x not in keep: os.remove(os.path.join(OUT, d, x))
-json.dump({"file": "SAVE AS: places.json, LOCATION: C:/MarvelApps/triphub/places/places.json (made by tools/places_build.py)", "checked": "2026-12-13", "places": out}, open(os.path.join(OUT, "places.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+json.dump({"file": "SAVE AS: places.json, LOCATION: C:/MarvelApps/triphub/places/places.json (made by tools/places_build.py)", "checked": "2026-12-15", "places": out}, open(os.path.join(OUT, "places.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 size = lambda d: sum(os.path.getsize(os.path.join(OUT, d, x)) for x in os.listdir(os.path.join(OUT, d))) // 1024
 print("no photo yet:", nopic)
 print(len(out), "places;", len(keep), "photos", size("p"), "KB + small", size("t"), "KB; list", os.path.getsize(os.path.join(OUT, "places.json")) // 1024, "KB")
