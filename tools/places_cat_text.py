@@ -1016,7 +1016,7 @@ Red Rock|park|A 13-mile drive past red cliffs, just outside Las Vegas. Book a ti
 Cathedral|park|Tan clay spires with narrow slots you can walk into.
 Berlin|odd|A ghost town next to the bones of giant sea reptiles.
 Mary Jane|-|closed through 2026 (storm damage), seen on Google 12/13
-Big Falls|water|A 100-foot waterfall in a rocky canyon. It's a rough hike, best in spring.
+Big Falls|-|Mount Charleston trail, closed by the Forest Service since 2024 with no reopening date
 Hunter Creek|water|A 30-foot waterfall in the pines, on a six-mile round trip from Reno. The trailhead closes at times, so check first.
 Lake Mead|water|Swim, boat or drive the shore of the lake behind Hoover Dam.
 Sand Harbor|-|already on the map
