@@ -90,6 +90,8 @@ for pid, st, kind, n, t, a, w, u, ll in E:
         if s[0] in (200, 202, 401, 403, 405, 406, 429): r["site"] = s[1].split("?")[0].replace("http://", "https://") if s[0] == 200 else u.replace("http://", "https://")
         if s[0] != 200: bad.append((pid, s))
     out.append(r)
+from places_library import apply as library_apply          # 12/25 Scott's Facebook Messenger places: the videos + new places (places_library.py)
+lib_v, lib_n, lib_todo = library_apply(out); print(f"library: {lib_n} new places, {lib_v} videos", *[f"\n  NEW ROW: {t}" for t in lib_todo])
 for r in out:
     b = BOX[r["st"]]; assert b[0] <= r["ll"][0] <= b[1] and b[2] <= r["ll"][1] <= b[3], ("not in its state", r["id"], r["ll"])
     assert len(r["n"]) <= 60 and "<" not in json.dumps(r, ensure_ascii=False), r["id"]
